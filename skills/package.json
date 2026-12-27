@@ -1,0 +1,13 @@
+{
+  "name": "yz-cekirdek-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YZ kernel — skills (pure JS; no runtime dependencies)",
+  "main": "skills.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test/node.test.js && node test/chromium.test.js",
+    "test:node": "node test/node.test.js",
+    "test:chromium": "node test/chromium.test.js"
+  }
+}

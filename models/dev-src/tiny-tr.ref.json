@@ -1,0 +1,69 @@
+{
+ "exact_match": 99,
+ "n": 100,
+ "samples": [
+  {
+   "prompt": "İşlem: kira hasan kılıç ekim 169811 tl\nSonuç:",
+   "expected": "{\"kategori\":\"KIRA\",\"yon\":\"gider\",\"tutar\":169811}",
+   "python_greedy": "{\"kategori\":\"KIRA\",\"yon\":\"gider\",\"tutar\":169811}"
+  },
+  {
+   "prompt": "İşlem: Turkcell Telefon Faturası 105.567 Try\nSonuç:",
+   "expected": "{\"kategori\":\"FATURA\",\"yon\":\"gider\",\"tutar\":105567}",
+   "python_greedy": "{\"kategori\":\"FATURA\",\"yon\":\"gider\",\"tutar\":105567}"
+  },
+  {
+   "prompt": "İşlem: kredi kartı borcu ödeme 94600 try\nSonuç:",
+   "expected": "{\"kategori\":\"KREDI\",\"yon\":\"gider\",\"tutar\":94600}",
+   "python_greedy": "{\"kategori\":\"KREDI\",\"yon\":\"gider\",\"tutar\":94600}"
+  },
+  {
+   "prompt": "İşlem: 60678 Try Bim Alışveriş\nSonuç:",
+   "expected": "{\"kategori\":\"ALISVERIS\",\"yon\":\"gider\",\"tutar\":60678}",
+   "python_greedy": "{\"kategori\":\"ALISVERIS\",\"yon\":\"gider\",\"tutar\":60678}"
+  },
+  {
+   "prompt": "İşlem: Su Faturası Şubat 80 Tl\nSonuç:",
+   "expected": "{\"kategori\":\"FATURA\",\"yon\":\"gider\",\"tutar\":80}",
+   "python_greedy": "{\"kategori\":\"FATURA\",\"yon\":\"gider\",\"tutar\":80}"
+  },
+  {
+   "prompt": "İşlem: kartsız nakit çekim 8600 TL\nSonuç:",
+   "expected": "{\"kategori\":\"NAKIT_CEKIM\",\"yon\":\"gider\",\"tutar\":8600}",
+   "python_greedy": "{\"kategori\":\"NAKIT_CEKIM\",\"yon\":\"gider\",\"tutar\":8600}"
+  },
+  {
+   "prompt": "İşlem: atlas otomotiv personel maaş 202892 tl\nSonuç:",
+   "expected": "{\"kategori\":\"MAAS\",\"yon\":\"gelir\",\"tutar\":202892}",
+   "python_greedy": "{\"kategori\":\"MAAS\",\"yon\":\"gelir\",\"tutar\":202892}"
+  },
+  {
+   "prompt": "İşlem: mayıs ayı kira ödemesi 14600 lira\nSonuç:",
+   "expected": "{\"kategori\":\"KIRA\",\"yon\":\"gider\",\"tutar\":14600}",
+   "python_greedy": "{\"kategori\":\"KIRA\",\"yon\":\"gider\",\"tutar\":14600}"
+  },
+  {
+   "prompt": "İşlem: ihtiyaç kredisi taksiti ekim 180 TL\nSonuç:",
+   "expected": "{\"kategori\":\"KREDI\",\"yon\":\"gider\",\"tutar\":180}",
+   "python_greedy": "{\"kategori\":\"KREDI\",\"yon\":\"gider\",\"tutar\":180}"
+  },
+  {
+   "prompt": "İşlem: ATM PARA ÇEKME 46400 TL\nSonuç:",
+   "expected": "{\"kategori\":\"NAKIT_CEKIM\",\"yon\":\"gider\",\"tutar\":46400}",
+   "python_greedy": "{\"kategori\":\"NAKIT_CEKIM\",\"yon\":\"gider\",\"tutar\":46400}"
+  },
+  {
+   "prompt": "İşlem: 242023 Tl Kartsız Nakit Çekim\nSonuç:",
+   "expected": "{\"kategori\":\"NAKIT_CEKIM\",\"yon\":\"gider\",\"tutar\":242023}",
+   "python_greedy": "{\"kategori\":\"NAKIT_CEKIM\",\"yon\":\"gider\",\"tutar\":242023}"
+  },
+  {
+   "prompt": "İşlem: 102894 Lira Giden Eft Mavi Yazılım\nSonuç:",
+   "expected": "{\"kategori\":\"HAVALE_GIDEN\",\"yon\":\"gider\",\"tutar\":102894}",
+   "python_greedy": "{\"kategori\":\"HAVALE_GIDEN\",\"yon\":\"gider\",\"tutar\":102894}"
+  }
+ ],
+ "n_params": 343872,
+ "steps": 3000,
+ "train_seconds": 710
+}

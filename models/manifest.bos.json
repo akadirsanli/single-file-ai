@@ -1,0 +1,20 @@
+{
+ "surum": "1.0.0",
+ "aciklama": "EMPTY edition: core + the runtimes of all three engines + OCR data only (no language model, no embedding models; they can be added from disk in the embedder tab). Paths in 'kaynaklar' are relative to this file. Build: node core/build/build.mjs --manifest=models/manifest.bos.json --mod=tam --hazirla=0 --out=dist/YZ_Cekirdek_v1.0.0_Bos.html",
+ "roller": {
+  "ocr": {
+   "diller": [
+    "tur",
+    "eng"
+   ],
+   "dosyalar": [
+    "m/tess/tur.traineddata.gz",
+    "m/tess/eng.traineddata.gz"
+   ]
+  }
+ },
+ "kaynaklar": {
+  "m/tess/tur.traineddata.gz": "../engines/ocr/dist/tur.traineddata.gz",
+  "m/tess/eng.traineddata.gz": "../engines/ocr/dist/eng.traineddata.gz"
+ }
+}

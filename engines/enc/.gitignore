@@ -1,0 +1,10 @@
+# build output and dependencies: regenerate with `npm ci && node build.mjs`
+node_modules/
+dist/
+# generated test pages, test results and benchmark results
+test/out/
+# optional benchmark models (python3 test/gen_models.py --only-bench)
+test/bench-models/
+__pycache__/
+# the page template is a source file
+!test/sayfa.src.html

@@ -1,0 +1,17 @@
+{
+  "name": "yz-motor-llm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "single-file-ai LLM engine (llama.cpp WASM via wllama, classic Blob worker)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test/build-test.mjs && node test/test.mjs"
+  },
+  "dependencies": {
+    "@wllama/wllama": "4.1.0",
+    "@wllama/wllama-compat": "4.1.0",
+    "esbuild": "^0.28.2"
+  }
+}

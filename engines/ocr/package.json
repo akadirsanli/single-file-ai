@@ -1,0 +1,16 @@
+{
+  "name": "yz-cekirdek-ocr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "single-file-ai OCR engine (tesseract.js-core WASM, Turkish + English, classic Blob worker)",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test/test.mjs"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "@tesseract.js-data/tur": "1.0.0",
+    "tesseract.js-core": "7.0.0"
+  }
+}

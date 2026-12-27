@@ -1,0 +1,8 @@
+node_modules/
+/dist/
+/models/real/
+/models/dev/
+/models/manifest.dev.json
+*.log
+.DS_Store
+/site/_build/

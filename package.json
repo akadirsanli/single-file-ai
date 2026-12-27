@@ -1,0 +1,34 @@
+{
+  "name": "single-file-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An offline local-AI kernel that ships as one self-contained HTML file",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build:engines": "npm ci --prefix engines/llm && npm run build --prefix engines/llm && npm ci --prefix engines/enc && npm run build --prefix engines/enc && npm ci --prefix engines/ocr && npm run build --prefix engines/ocr",
+    "build": "node core/build/build.mjs --out=dist",
+    "build:runtime": "node core/build/build.mjs --manifest=models/manifest.bos.json --mod=tam --hazirla=0 --out=dist --ad=YZ_Cekirdek_v{surum}_Bos.html",
+    "build:lite": "node models/fetch.mjs --set=hafif && node core/build/build.mjs --manifest=models/manifest.hafif.json --mod=tam --hazirla=0 --out=dist --ad=YZ_Cekirdek_v{surum}_Hafif.html",
+    "build:standard": "node models/fetch.mjs --set=standart && node core/build/build.mjs --manifest=models/manifest.standart.json --mod=tam --hazirla=0 --out=dist --ad=YZ_Cekirdek_v{surum}_Standart.html",
+    "build:full": "node models/fetch.mjs && node core/build/build.mjs --manifest=models/manifest.tam.json --mod=tam --hazirla=0 --out=dist --ad=YZ_Cekirdek_v{surum}_Tam.html",
+    "test:core": "node core/test/calistir.mjs",
+    "test:skills": "node skills/build.mjs && node skills/test/node.test.js && node skills/test/chromium.test.js",
+    "test:engines": "npm test --prefix engines/llm && npm test --prefix engines/enc && npm test --prefix engines/ocr",
+    "test:unit": "npm run test:core && npm run test:skills && npm run test:engines",
+    "test:ui": "node ui/build.mjs && node ui/test/test.js && node ui/test/en.js && node core/build/build.mjs --mod=tam --out=ui/test/gecici/tumlesik-tam.html --sessiz && node ui/test/tumlesik.js",
+    "test:embedder": "node embedder/test/run.mjs && node embedder/test/gercek.mjs",
+    "test:e2e": "npm run test:ui && npm run test:embedder && node skills/test/cekirdek-entegrasyon.js && node test/e2e.cjs",
+    "test": "npm run test:unit && npm run test:e2e"
+  },
+  "peerDependencies": {
+    "playwright": ">=1.40"
+  },
+  "peerDependenciesMeta": {
+    "playwright": {
+      "optional": true
+    }
+  }
+}

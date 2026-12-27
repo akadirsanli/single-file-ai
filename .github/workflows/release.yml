@@ -1,0 +1,43 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build engines
+        run: npm run build:engines
+      - name: Build the runtime-only file
+        run: npm run build:runtime -- --out=release --ad=single-file-ai-${{ github.ref_name }}-runtime.html
+      - name: Download the language model (pinned, SHA-256 verified) and split it into a pack
+        run: |
+          node models/fetch.mjs --set=llm
+          node embedder/paket-cli.mjs --manifest models/manifest.tam.json --ad YZ_Model_Qwen3.5-0.8B --cikti release
+      - name: Checksums
+        run: |
+          cp LICENSE THIRD_PARTY_NOTICES.md release/
+          cd release && rm -f *.build.json && sha256sum * > SHA256SUMS.txt && ls -la
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: release/*
+          generate_release_notes: true
+          body: |
+            **Files**
+            - `single-file-ai-${{ github.ref_name }}-runtime.html`: the kernel with its engines and OCR data, no models (about 26 MB). Open it from disk.
+            - `YZ_Model_Qwen3.5-0.8B.yzpaket.json`, `.p1`, `.p2` (and the optional `.gorsel` vision projector): the language model as a split pack. Add it in the *Add language model* panel, then *Save as single file*.
+
+            Editions with the embedding models built in are produced locally with `npm run build:lite`, `build:standard` or `build:full`.
+            The model pack is Qwen3.5-0.8B (Apache-2.0); see `THIRD_PARTY_NOTICES.md`.
+
+            Tested only in headless Chromium on Linux. See the README for limits.

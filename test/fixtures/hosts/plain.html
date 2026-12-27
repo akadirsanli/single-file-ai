@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo host — plain page</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; margin: 2rem auto; max-width: 46rem; padding: 0 1rem; }
+  table { border-collapse: collapse; width: 100%; }
+  td, th { border: 1px solid #bbb; padding: .3rem .6rem; text-align: left; }
+  .row.sel { background: #fe9; }
+  #help { border: 1px solid #888; padding: .6rem; margin-top: 1rem; }
+</style>
+</head>
+<body>
+<main id="main">
+<h1>Demo host: plain page</h1>
+<p>A synthetic single-file tool used as an embedding target in the tests. Non-ASCII sample: İstanbul, ğüşiöç, ÇĞÖŞÜ.</p>
+<table>
+  <thead><tr><th>Description</th><th>Amount</th></tr></thead>
+  <tbody id="rows">
+    <tr class="row" data-amount="1284.35"><td>Elektrik faturası şubat</td><td>1.284,35</td></tr>
+    <tr class="row" data-amount="18000"><td>Kira ödemesi</td><td>18.000,00</td></tr>
+    <tr class="row" data-amount="42500"><td>Maaş ödemesi mart</td><td>42.500,00</td></tr>
+    <tr class="row" data-amount="349.9"><td>Çarşı alışverişi</td><td>349,90</td></tr>
+    <tr class="row" data-amount="75.5"><td>İnternet aboneliği</td><td>75,50</td></tr>
+  </tbody>
+</table>
+<div id="help" hidden>Shortcuts: <kbd>?</kbd> help · <kbd>1</kbd>–<kbd>9</kbd> select a row · <kbd>j</kbd>/<kbd>k</kbd> move</div>
+</main>
+<script>
+(function () {
+  'use strict';
+  var keys = [], state = { sel: 0, helpOpen: false, pastes: 0 };
+  function rows() { return Array.prototype.slice.call(document.querySelectorAll('#rows tr')); }
+  function paint() {
+    rows().forEach(function (tr, i) { tr.className = i + 1 === state.sel ? 'row sel' : 'row'; });
+    var h = document.getElementById('help'); if (h) h.hidden = !state.helpOpen;
+  }
+  ['keydown', 'keyup', 'keypress', 'paste'].forEach(function (t) {
+    document.addEventListener(t, function (e) {
+      keys.push(t + ':' + (e.key || ''));
+      if (t === 'paste') { state.pastes++; return; }
+      if (t !== 'keydown') return;
+      if (e.key === '?') state.helpOpen = !state.helpOpen;
+      else if (/^[1-9]$/.test(e.key)) state.sel = Math.min(rows().length, +e.key);
+      else if (e.key === 'j') state.sel = Math.min(rows().length, state.sel + 1);
+      else if (e.key === 'k') state.sel = Math.max(0, state.sel - 1);
+      paint();
+    });
+  });
+  function hex(buf) { return Array.prototype.map.call(new Uint8Array(buf), function (b) { return (b < 16 ? '0' : '') + b.toString(16); }).join(''); }
+  function sha(text) { return crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)).then(hex); }
+  function amounts() { return rows().map(function (tr) { return parseFloat(tr.getAttribute('data-amount')); }); }
+  function baseSnapshot() {
+    var a = amounts(), main = document.getElementById('main');
+    return sha(main.textContent.replace(/\s+/g, ' ').trim()).then(function (textSha) {
+      return { title: document.title, lang: document.documentElement.lang, charset: document.characterSet, rows: a.length,
+        total: Math.round(a.reduce(function (x, y) { return x + y; }, 0) * 100) / 100,
+        sorted: rows().map(function (tr) { return tr.cells[0].textContent; }).sort(function (x, y) { return x.localeCompare(y, 'tr'); }).join('|'),
+        mainElements: main.querySelectorAll('*').length, mainTextSha: textSha, sel: state.sel, helpOpen: state.helpOpen, pastes: state.pastes };
+    });
+  }
+  window.DemoHost = { name: 'plain', keys: keys, state: state, ready: Promise.resolve(true),
+    snapshot: function () { return baseSnapshot().then(function (s) { s.name = 'plain'; return s; }); } };
+})();
+</script>
+</body>
+</html>

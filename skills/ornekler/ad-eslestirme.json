@@ -1,0 +1,19 @@
+{
+  "ad": "Name list matching",
+  "aciklama": "Matches the person/company name on each row against a reference list (e.g. a customer or supplier list). Embedding similarity is combined with character-level similarity (Jaro-Winkler, token set); Turkish upper/lower case and diacritic differences are ignored. The reference list is supplied at run time: calistir(satirlar, {baglam:{liste:[…]}}). Rule outputs (kesin = certain, olası = likely, zayıf = weak, yok = none) are kept in Turkish.",
+  "girdiAlanlari": ["ad"],
+  "baglamAlanlari": ["liste"],
+  "ornekGirdi": [ { "ad": "YILMAZ AHMET" }, { "ad": "Deniz Insaat San. Tic. Ltd. Sti." }, { "ad": "Ayşe Kaya" } ],
+  "ornekBaglam": { "liste": ["Ahmet Yılmaz", "Deniz İnşaat Sanayi ve Ticaret Limited Şirketi", "Mehmet Öztürk", "Kuzey Gıda A.Ş."] },
+  "adimlar": [
+    { "tur": "kural", "ad": "Normalise the name", "girdi": "ad", "fn": "adNormal", "cikti": "adSade" },
+    { "tur": "esle", "ad": "Match against the list", "girdi": "ad", "cikti": "eslesme", "adaylar": { "baglam": "liste" }, "karma": true, "k": 1, "esik": 0.6 },
+    { "tur": "kural", "ad": "Match status", "cikti": "eslesmeDurumu",
+      "kurallar": [
+        { "eger": { "alan": "eslesme_skor", "op": "buyukEsit", "deger": 0.93 }, "ise": "kesin" },
+        { "eger": { "alan": "eslesme_skor", "op": "buyukEsit", "deger": 0.8 }, "ise": "olası" },
+        { "eger": { "alan": "eslesme", "op": "dolu" }, "ise": "zayıf" }
+      ],
+      "degilse": "yok" }
+  ]
+}

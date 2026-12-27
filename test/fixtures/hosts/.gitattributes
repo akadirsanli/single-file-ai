@@ -1,0 +1,2 @@
+# Host fixtures are compared byte for byte (BOM, CRLF line endings): never let git normalise them.
+*.html -text

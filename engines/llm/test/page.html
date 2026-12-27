@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src blob:; connect-src blob: data:; img-src blob: data:; style-src 'unsafe-inline'">
+<title>YZ Çekirdek: LLM engine test page</title>
+<style>
+  body { font: 14px/1.45 system-ui, sans-serif; margin: 16px; max-width: 900px; color: #1c2430; background: #f6f7f9; }
+  h1 { font-size: 18px; } fieldset { border: 1px solid #c9d0da; border-radius: 6px; margin: 10px 0; background: #fff; }
+  textarea, input[type=text] { width: 100%; box-sizing: border-box; font: inherit; }
+  button { font: inherit; padding: 4px 12px; margin: 4px 4px 4px 0; }
+  pre { background: #10151c; color: #d8e1ec; padding: 8px; border-radius: 6px; white-space: pre-wrap; min-height: 2em; max-height: 320px; overflow: auto; }
+  small { color: #5a6676; }
+</style>
+</head>
+<body>
+<h1>LLM engine test page <small id="surum"></small></h1>
+<p><small>This page is a single file and uses no network. Embedded test model: <b>tiny-tr</b> (a toy: Turkish bank transaction line → JSON). To try another GGUF, pick a file below.</small></p>
+<fieldset><legend>Model</legend>
+  <label>GGUF file (optional; model + mmproj + LoRA can be selected together): <input type="file" id="dosya" multiple accept=".gguf"></label><br>
+  <label>Context (n_ctx): <input type="text" id="nctx" value="2048" style="width:80px"></label>
+  <button id="yukle">Load</button> <button id="bosalt">Unload</button> <button id="olc">Measure speed</button>
+  <pre id="durum">preparing…</pre>
+</fieldset>
+<fieldset><legend>Chat / extraction</legend>
+  <textarea id="girdi" rows="2">Giden EFT Ayşe Kaya 3.250 TL</textarea>
+  <label>Image (if an mmproj is loaded): <input type="file" id="gorsel" accept="image/*"></label><br>
+  <button id="gonder">Send</button> <button id="cikar">Extract with schema</button> <button id="durdur">Stop</button>
+  <pre id="cikti"></pre>
+  <small id="hiz"></small>
+</fieldset>
+<!--YUK-->
+</body>
+</html>

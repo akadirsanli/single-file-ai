@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' blob: 'wasm-unsafe-eval'; worker-src blob:; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'">
+<title>YZ Çekirdek: enc engine test page</title>
+<style>
+  body { font: 14px/1.45 system-ui, sans-serif; margin: 24px; max-width: 920px; color: #1d2733; background: #f6f7f9; }
+  h1 { font-size: 18px; } h2 { font-size: 15px; margin: 18px 0 6px; }
+  textarea { width: 100%; height: 110px; font: 13px ui-monospace, monospace; box-sizing: border-box; }
+  button { padding: 6px 14px; margin: 6px 6px 6px 0; }
+  pre { background: #fff; border: 1px solid #d5dae1; padding: 10px; overflow: auto; font-size: 12px; white-space: pre-wrap; }
+  .not { color: #5b6876; font-size: 12px; }
+</style>
+</head>
+<body>
+<h1>YZ Çekirdek: enc engine (embedding) test page</h1>
+<p class="not">This page is a single file and never connects to the internet. The models are random-weight test models: the numbers carry no meaning, they only show that the path works.</p>
+<h2>Text embedding</h2>
+<textarea id="metin">HAVALE AHMET YILMAZ KİRA ÖDEMESİ MART 2024
+GELEN EFT AYŞE KAYA KİRA ÖDEMESİ
+POS HARCAMA MİGROS İSTANBUL TR
+ATM NAKİT ÇEKİM ANKARA ŞUBESİ 2.500,00 TL</textarea>
+<button id="gom">Embed and show similarities</button>
+<label><input type="checkbox" id="statik"> static embedding (pure JS)</label>
+<h2>Image embedding</h2>
+<input type="file" id="dosya" accept="image/*"> <span class="not">or paste an image into the page with Ctrl+V</span>
+<h2>Result</h2>
+<pre id="cikti">Ready.</pre>
+<h2>State</h2>
+<button id="durum">Refresh state</button><button id="kapat">Close the engine (release memory)</button>
+<pre id="durumCikti">—</pre>
+<!--__VARLIKLAR__-->
+<script>
+/*__ISTEMCI__*/
+(function () {
+  'use strict';
+  var BEKLENEN = /*__BEKLENEN__*/null;
+  // ---- mimics the kernel store: base64 <script> tags -> Blob ----
+  var varliklar = {};
+  function coz(b64) {
+    if (Uint8Array.fromBase64) return Uint8Array.fromBase64(b64);
+    var s = atob(b64), u = new Uint8Array(s.length);
+    for (var i = 0; i < s.length; i++) u[i] = s.charCodeAt(i);
+    return u;
+  }
+  document.querySelectorAll('script[type="application/x-yz-varlik"]').forEach(function (s) {
+    var ad = s.getAttribute('data-ad');
+    varliklar[ad] = new Blob([coz(s.textContent)], { type: ad.endsWith('.js') ? 'text/javascript' : 'application/octet-stream' });
+    s.remove();
+  });
+  var csp = [];
+  document.addEventListener('securitypolicyviolation', function (e) { csp.push(e.violatedDirective + ' ' + e.blockedURI); });
+  function D(id) { return Array.prototype.slice.call(arguments, 1).map(function (d) { return 'm/' + id + '/' + d; }); }
+  var ROLLER = {
+    embed: { id: 'e5-tiny', tur: 'onnx', dosyalar: D('e5-tiny', 'config.json', 'tokenizer.json', 'tokenizer_config.json', 'onnx/model_quantized.onnx'), boyut: 64, onek: { sorgu: 'query: ', belge: 'passage: ' } },
+    imgEmbed: { id: 'img-tiny', tur: 'onnx', dosyalar: D('img-tiny', 'config.json', 'preprocessor_config.json', 'onnx/model_quantized.onnx'), boyut: 32 },
+    statik: { id: 'statik-tiny', tur: 'statik', dosyalar: D('statik-tiny', 'config.json', 'tokenizer.json', 'tokenizer_config.json', 'model.safetensors'), boyut: 48 }
+  };
+  /** Build a client for testing. sec: {roller, ayar, wasmsiz, hepsiBaslatta} */
+  function kur(sec) {
+    sec = sec || {};
+    var bv = {};
+    if (!sec.wasmsiz) bv['rt/enc/ort.wasm'] = varliklar['rt/enc/ort.wasm'];
+    if (sec.hepsiBaslatta) Object.keys(varliklar).forEach(function (ad) { if (ad.indexOf('m/') === 0) bv[ad] = varliklar[ad]; });
+    return YZEncIstemci.encIstemci({
+      workerKod: varliklar['rt/enc/worker.js'], varliklar: bv, roller: sec.roller || ROLLER, ayar: sec.ayar || {},
+      varlikAl: sec.hepsiBaslatta ? undefined : function (ad) { return Promise.resolve(varliklar[ad]); }
+    });
+  }
+  window.__encDeneme = { YZEncIstemci: YZEncIstemci, varliklar: varliklar, BEKLENEN: BEKLENEN, ROLLER: ROLLER, kur: kur, D: D, csp: csp };
+
+  // ---- small UI ----
+  var enc = null, cikti = document.getElementById('cikti');
+  function motor() { return enc || (enc = kur()); }
+  function yaz(x) { cikti.textContent = typeof x === 'string' ? x : JSON.stringify(x, null, 1); }
+  function hata(e) { yaz('Error: ' + (e && e.message || e)); }
+  document.getElementById('gom').onclick = function () {
+    var satirlar = document.getElementById('metin').value.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
+    var rol = document.getElementById('statik').checked ? 'statik' : 'embed', t0 = performance.now();
+    yaz('Computing…');
+    motor().gom(satirlar, { tur: 'belge', rol: rol }).then(function (v) {
+      var ms = performance.now() - t0, tablo = v.map(function (a) { return v.map(function (b) { var s = 0; for (var i = 0; i < a.length; i++) s += a[i] * b[i]; return s.toFixed(3); }).join('  '); });
+      yaz(satirlar.length + ' texts, dimension ' + (v[0] ? v[0].length : 0) + ', ' + ms.toFixed(0) + ' ms\n\nCosine similarities:\n' + tablo.join('\n'));
+    }, hata);
+  };
+  function gorsel(b) {
+    yaz('Computing…');
+    motor().gorselGom(b).then(function (v) { yaz('Image embedding: dimension ' + v[0].length + '\nfirst 8 components: ' + Array.from(v[0].slice(0, 8)).map(function (x) { return x.toFixed(4); }).join(', ')); }, hata);
+  }
+  document.getElementById('dosya').onchange = function (e) { if (e.target.files[0]) gorsel(e.target.files[0]); };
+  document.addEventListener('paste', function (e) {
+    var f = Array.prototype.find.call(e.clipboardData ? e.clipboardData.files : [], function (x) { return x.type.indexOf('image/') === 0; });
+    if (f) { e.preventDefault(); gorsel(f); }
+  });
+  document.getElementById('durum').onclick = function () { document.getElementById('durumCikti').textContent = JSON.stringify(motor().durum(), null, 1); };
+  document.getElementById('kapat').onclick = function () { if (enc) enc.kapat(); document.getElementById('durumCikti').textContent = 'Engine closed.'; };
+})();
+</script>
+</body>
+</html>

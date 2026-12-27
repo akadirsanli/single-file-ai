@@ -1,0 +1,1766 @@
+[
+ {
+  "ad": "tablo-inter12-acik",
+  "gercek": "Cari Hesap Ekstresi\nÖrnek Kırtasiye Ltd. Şti. - cari kod 0417-5001 · 01.12.2026 - 17.12.2026\nİşlem tarihi Açıklama Tutar (TL) Bakiye (TL)\n02.12.2026 TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR -1.250,00 48.317,45\n02.12.2026 SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş. 12.400,00 60.717,45\n03.12.2026 Ofis mobilyası alımı -3.899,90 56.817,55\n03.12.2026 KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL -214,75 56.602,80\n04.12.2026 KARGO VE GÖNDERİM ÜCRETİ -12,50 56.590,30\n05.12.2026 Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ. 37.500,00 94.090,30\n07.12.2026 NAKİT AVANS - ÜSKÜDAR DEPOSU -2.000,00 92.090,30\n08.12.2026 Fatura ödemesi - doğalgaz (aralık) -1.184,32 90.905,98\n09.12.2026 İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350 -20.617,50 70.288,48\n10.12.2026 Yıl sonu prim ödemesi -25.000,00 45.288,48\n11.12.2026 GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK 750,00 46.038,48\n12.12.2026 Sipariş tahsilatı - sipariş no 0047712 18.960,00 64.998,48\n14.12.2026 KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ -17.500,00 47.498,48\n15.12.2026 Elektrik ve su faturası -86,14 47.412,34\n16.12.2026 Otomatik ödeme talimatı - sigorta primi -942,00 46.470,34\n17.12.2026 İADE - HASARLI ÜRÜN BEDELİ -5.000,00 41.470,34",
+  "tur": "tablo",
+  "px": 12,
+  "tema": "acik",
+  "hucre": [
+   [
+    "İşlem tarihi",
+    "Açıklama",
+    "Tutar (TL)",
+    "Bakiye (TL)"
+   ],
+   [
+    "02.12.2026",
+    "TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR",
+    "-1.250,00",
+    "48.317,45"
+   ],
+   [
+    "02.12.2026",
+    "SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş.",
+    "12.400,00",
+    "60.717,45"
+   ],
+   [
+    "03.12.2026",
+    "Ofis mobilyası alımı",
+    "-3.899,90",
+    "56.817,55"
+   ],
+   [
+    "03.12.2026",
+    "KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL",
+    "-214,75",
+    "56.602,80"
+   ],
+   [
+    "04.12.2026",
+    "KARGO VE GÖNDERİM ÜCRETİ",
+    "-12,50",
+    "56.590,30"
+   ],
+   [
+    "05.12.2026",
+    "Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ.",
+    "37.500,00",
+    "94.090,30"
+   ],
+   [
+    "07.12.2026",
+    "NAKİT AVANS - ÜSKÜDAR DEPOSU",
+    "-2.000,00",
+    "92.090,30"
+   ],
+   [
+    "08.12.2026",
+    "Fatura ödemesi - doğalgaz (aralık)",
+    "-1.184,32",
+    "90.905,98"
+   ],
+   [
+    "09.12.2026",
+    "İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350",
+    "-20.617,50",
+    "70.288,48"
+   ],
+   [
+    "10.12.2026",
+    "Yıl sonu prim ödemesi",
+    "-25.000,00",
+    "45.288,48"
+   ],
+   [
+    "11.12.2026",
+    "GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK",
+    "750,00",
+    "46.038,48"
+   ],
+   [
+    "12.12.2026",
+    "Sipariş tahsilatı - sipariş no 0047712",
+    "18.960,00",
+    "64.998,48"
+   ],
+   [
+    "14.12.2026",
+    "KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ",
+    "-17.500,00",
+    "47.498,48"
+   ],
+   [
+    "15.12.2026",
+    "Elektrik ve su faturası",
+    "-86,14",
+    "47.412,34"
+   ],
+   [
+    "16.12.2026",
+    "Otomatik ödeme talimatı - sigorta primi",
+    "-942,00",
+    "46.470,34"
+   ],
+   [
+    "17.12.2026",
+    "İADE - HASARLI ÜRÜN BEDELİ",
+    "-5.000,00",
+    "41.470,34"
+   ]
+  ],
+  "dosya": "tablo-inter12-acik.png",
+  "bayt": 115864
+ },
+ {
+  "ad": "tablo-inter12-koyu",
+  "gercek": "Cari Hesap Ekstresi\nÖrnek Kırtasiye Ltd. Şti. - cari kod 0417-5001 · 01.12.2026 - 17.12.2026\nİşlem tarihi Açıklama Tutar (TL) Bakiye (TL)\n02.12.2026 TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR -1.250,00 48.317,45\n02.12.2026 SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş. 12.400,00 60.717,45\n03.12.2026 Ofis mobilyası alımı -3.899,90 56.817,55\n03.12.2026 KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL -214,75 56.602,80\n04.12.2026 KARGO VE GÖNDERİM ÜCRETİ -12,50 56.590,30\n05.12.2026 Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ. 37.500,00 94.090,30\n07.12.2026 NAKİT AVANS - ÜSKÜDAR DEPOSU -2.000,00 92.090,30\n08.12.2026 Fatura ödemesi - doğalgaz (aralık) -1.184,32 90.905,98\n09.12.2026 İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350 -20.617,50 70.288,48\n10.12.2026 Yıl sonu prim ödemesi -25.000,00 45.288,48\n11.12.2026 GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK 750,00 46.038,48\n12.12.2026 Sipariş tahsilatı - sipariş no 0047712 18.960,00 64.998,48\n14.12.2026 KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ -17.500,00 47.498,48\n15.12.2026 Elektrik ve su faturası -86,14 47.412,34\n16.12.2026 Otomatik ödeme talimatı - sigorta primi -942,00 46.470,34\n17.12.2026 İADE - HASARLI ÜRÜN BEDELİ -5.000,00 41.470,34",
+  "tur": "tablo",
+  "px": 12,
+  "tema": "koyu",
+  "hucre": [
+   [
+    "İşlem tarihi",
+    "Açıklama",
+    "Tutar (TL)",
+    "Bakiye (TL)"
+   ],
+   [
+    "02.12.2026",
+    "TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR",
+    "-1.250,00",
+    "48.317,45"
+   ],
+   [
+    "02.12.2026",
+    "SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş.",
+    "12.400,00",
+    "60.717,45"
+   ],
+   [
+    "03.12.2026",
+    "Ofis mobilyası alımı",
+    "-3.899,90",
+    "56.817,55"
+   ],
+   [
+    "03.12.2026",
+    "KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL",
+    "-214,75",
+    "56.602,80"
+   ],
+   [
+    "04.12.2026",
+    "KARGO VE GÖNDERİM ÜCRETİ",
+    "-12,50",
+    "56.590,30"
+   ],
+   [
+    "05.12.2026",
+    "Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ.",
+    "37.500,00",
+    "94.090,30"
+   ],
+   [
+    "07.12.2026",
+    "NAKİT AVANS - ÜSKÜDAR DEPOSU",
+    "-2.000,00",
+    "92.090,30"
+   ],
+   [
+    "08.12.2026",
+    "Fatura ödemesi - doğalgaz (aralık)",
+    "-1.184,32",
+    "90.905,98"
+   ],
+   [
+    "09.12.2026",
+    "İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350",
+    "-20.617,50",
+    "70.288,48"
+   ],
+   [
+    "10.12.2026",
+    "Yıl sonu prim ödemesi",
+    "-25.000,00",
+    "45.288,48"
+   ],
+   [
+    "11.12.2026",
+    "GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK",
+    "750,00",
+    "46.038,48"
+   ],
+   [
+    "12.12.2026",
+    "Sipariş tahsilatı - sipariş no 0047712",
+    "18.960,00",
+    "64.998,48"
+   ],
+   [
+    "14.12.2026",
+    "KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ",
+    "-17.500,00",
+    "47.498,48"
+   ],
+   [
+    "15.12.2026",
+    "Elektrik ve su faturası",
+    "-86,14",
+    "47.412,34"
+   ],
+   [
+    "16.12.2026",
+    "Otomatik ödeme talimatı - sigorta primi",
+    "-942,00",
+    "46.470,34"
+   ],
+   [
+    "17.12.2026",
+    "İADE - HASARLI ÜRÜN BEDELİ",
+    "-5.000,00",
+    "41.470,34"
+   ]
+  ],
+  "dosya": "tablo-inter12-koyu.png",
+  "bayt": 117461
+ },
+ {
+  "ad": "tablo-arial11-acik",
+  "gercek": "Cari Hesap Ekstresi\nÖrnek Kırtasiye Ltd. Şti. - cari kod 0417-5001 · 01.12.2026 - 17.12.2026\nİşlem tarihi Açıklama Tutar (TL) Bakiye (TL)\n02.12.2026 TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR -1.250,00 48.317,45\n02.12.2026 SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş. 12.400,00 60.717,45\n03.12.2026 Ofis mobilyası alımı -3.899,90 56.817,55\n03.12.2026 KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL -214,75 56.602,80\n04.12.2026 KARGO VE GÖNDERİM ÜCRETİ -12,50 56.590,30\n05.12.2026 Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ. 37.500,00 94.090,30\n07.12.2026 NAKİT AVANS - ÜSKÜDAR DEPOSU -2.000,00 92.090,30\n08.12.2026 Fatura ödemesi - doğalgaz (aralık) -1.184,32 90.905,98\n09.12.2026 İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350 -20.617,50 70.288,48\n10.12.2026 Yıl sonu prim ödemesi -25.000,00 45.288,48\n11.12.2026 GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK 750,00 46.038,48\n12.12.2026 Sipariş tahsilatı - sipariş no 0047712 18.960,00 64.998,48\n14.12.2026 KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ -17.500,00 47.498,48\n15.12.2026 Elektrik ve su faturası -86,14 47.412,34\n16.12.2026 Otomatik ödeme talimatı - sigorta primi -942,00 46.470,34\n17.12.2026 İADE - HASARLI ÜRÜN BEDELİ -5.000,00 41.470,34",
+  "tur": "tablo",
+  "px": 11,
+  "tema": "acik",
+  "hucre": [
+   [
+    "İşlem tarihi",
+    "Açıklama",
+    "Tutar (TL)",
+    "Bakiye (TL)"
+   ],
+   [
+    "02.12.2026",
+    "TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR",
+    "-1.250,00",
+    "48.317,45"
+   ],
+   [
+    "02.12.2026",
+    "SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş.",
+    "12.400,00",
+    "60.717,45"
+   ],
+   [
+    "03.12.2026",
+    "Ofis mobilyası alımı",
+    "-3.899,90",
+    "56.817,55"
+   ],
+   [
+    "03.12.2026",
+    "KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL",
+    "-214,75",
+    "56.602,80"
+   ],
+   [
+    "04.12.2026",
+    "KARGO VE GÖNDERİM ÜCRETİ",
+    "-12,50",
+    "56.590,30"
+   ],
+   [
+    "05.12.2026",
+    "Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ.",
+    "37.500,00",
+    "94.090,30"
+   ],
+   [
+    "07.12.2026",
+    "NAKİT AVANS - ÜSKÜDAR DEPOSU",
+    "-2.000,00",
+    "92.090,30"
+   ],
+   [
+    "08.12.2026",
+    "Fatura ödemesi - doğalgaz (aralık)",
+    "-1.184,32",
+    "90.905,98"
+   ],
+   [
+    "09.12.2026",
+    "İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350",
+    "-20.617,50",
+    "70.288,48"
+   ],
+   [
+    "10.12.2026",
+    "Yıl sonu prim ödemesi",
+    "-25.000,00",
+    "45.288,48"
+   ],
+   [
+    "11.12.2026",
+    "GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK",
+    "750,00",
+    "46.038,48"
+   ],
+   [
+    "12.12.2026",
+    "Sipariş tahsilatı - sipariş no 0047712",
+    "18.960,00",
+    "64.998,48"
+   ],
+   [
+    "14.12.2026",
+    "KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ",
+    "-17.500,00",
+    "47.498,48"
+   ],
+   [
+    "15.12.2026",
+    "Elektrik ve su faturası",
+    "-86,14",
+    "47.412,34"
+   ],
+   [
+    "16.12.2026",
+    "Otomatik ödeme talimatı - sigorta primi",
+    "-942,00",
+    "46.470,34"
+   ],
+   [
+    "17.12.2026",
+    "İADE - HASARLI ÜRÜN BEDELİ",
+    "-5.000,00",
+    "41.470,34"
+   ]
+  ],
+  "dosya": "tablo-arial11-acik.png",
+  "bayt": 98061
+ },
+ {
+  "ad": "tablo-arial11-koyu",
+  "gercek": "Cari Hesap Ekstresi\nÖrnek Kırtasiye Ltd. Şti. - cari kod 0417-5001 · 01.12.2026 - 17.12.2026\nİşlem tarihi Açıklama Tutar (TL) Bakiye (TL)\n02.12.2026 TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR -1.250,00 48.317,45\n02.12.2026 SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş. 12.400,00 60.717,45\n03.12.2026 Ofis mobilyası alımı -3.899,90 56.817,55\n03.12.2026 KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL -214,75 56.602,80\n04.12.2026 KARGO VE GÖNDERİM ÜCRETİ -12,50 56.590,30\n05.12.2026 Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ. 37.500,00 94.090,30\n07.12.2026 NAKİT AVANS - ÜSKÜDAR DEPOSU -2.000,00 92.090,30\n08.12.2026 Fatura ödemesi - doğalgaz (aralık) -1.184,32 90.905,98\n09.12.2026 İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350 -20.617,50 70.288,48\n10.12.2026 Yıl sonu prim ödemesi -25.000,00 45.288,48\n11.12.2026 GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK 750,00 46.038,48\n12.12.2026 Sipariş tahsilatı - sipariş no 0047712 18.960,00 64.998,48\n14.12.2026 KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ -17.500,00 47.498,48\n15.12.2026 Elektrik ve su faturası -86,14 47.412,34\n16.12.2026 Otomatik ödeme talimatı - sigorta primi -942,00 46.470,34\n17.12.2026 İADE - HASARLI ÜRÜN BEDELİ -5.000,00 41.470,34",
+  "tur": "tablo",
+  "px": 11,
+  "tema": "koyu",
+  "hucre": [
+   [
+    "İşlem tarihi",
+    "Açıklama",
+    "Tutar (TL)",
+    "Bakiye (TL)"
+   ],
+   [
+    "02.12.2026",
+    "TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR",
+    "-1.250,00",
+    "48.317,45"
+   ],
+   [
+    "02.12.2026",
+    "SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş.",
+    "12.400,00",
+    "60.717,45"
+   ],
+   [
+    "03.12.2026",
+    "Ofis mobilyası alımı",
+    "-3.899,90",
+    "56.817,55"
+   ],
+   [
+    "03.12.2026",
+    "KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL",
+    "-214,75",
+    "56.602,80"
+   ],
+   [
+    "04.12.2026",
+    "KARGO VE GÖNDERİM ÜCRETİ",
+    "-12,50",
+    "56.590,30"
+   ],
+   [
+    "05.12.2026",
+    "Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ.",
+    "37.500,00",
+    "94.090,30"
+   ],
+   [
+    "07.12.2026",
+    "NAKİT AVANS - ÜSKÜDAR DEPOSU",
+    "-2.000,00",
+    "92.090,30"
+   ],
+   [
+    "08.12.2026",
+    "Fatura ödemesi - doğalgaz (aralık)",
+    "-1.184,32",
+    "90.905,98"
+   ],
+   [
+    "09.12.2026",
+    "İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350",
+    "-20.617,50",
+    "70.288,48"
+   ],
+   [
+    "10.12.2026",
+    "Yıl sonu prim ödemesi",
+    "-25.000,00",
+    "45.288,48"
+   ],
+   [
+    "11.12.2026",
+    "GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK",
+    "750,00",
+    "46.038,48"
+   ],
+   [
+    "12.12.2026",
+    "Sipariş tahsilatı - sipariş no 0047712",
+    "18.960,00",
+    "64.998,48"
+   ],
+   [
+    "14.12.2026",
+    "KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ",
+    "-17.500,00",
+    "47.498,48"
+   ],
+   [
+    "15.12.2026",
+    "Elektrik ve su faturası",
+    "-86,14",
+    "47.412,34"
+   ],
+   [
+    "16.12.2026",
+    "Otomatik ödeme talimatı - sigorta primi",
+    "-942,00",
+    "46.470,34"
+   ],
+   [
+    "17.12.2026",
+    "İADE - HASARLI ÜRÜN BEDELİ",
+    "-5.000,00",
+    "41.470,34"
+   ]
+  ],
+  "dosya": "tablo-arial11-koyu.png",
+  "bayt": 99057
+ },
+ {
+  "ad": "tablo-calibri13-acik",
+  "gercek": "Cari Hesap Ekstresi\nÖrnek Kırtasiye Ltd. Şti. - cari kod 0417-5001 · 01.12.2026 - 17.12.2026\nİşlem tarihi Açıklama Tutar (TL) Bakiye (TL)\n02.12.2026 TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR -1.250,00 48.317,45\n02.12.2026 SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş. 12.400,00 60.717,45\n03.12.2026 Ofis mobilyası alımı -3.899,90 56.817,55\n03.12.2026 KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL -214,75 56.602,80\n04.12.2026 KARGO VE GÖNDERİM ÜCRETİ -12,50 56.590,30\n05.12.2026 Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ. 37.500,00 94.090,30\n07.12.2026 NAKİT AVANS - ÜSKÜDAR DEPOSU -2.000,00 92.090,30\n08.12.2026 Fatura ödemesi - doğalgaz (aralık) -1.184,32 90.905,98\n09.12.2026 İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350 -20.617,50 70.288,48\n10.12.2026 Yıl sonu prim ödemesi -25.000,00 45.288,48\n11.12.2026 GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK 750,00 46.038,48\n12.12.2026 Sipariş tahsilatı - sipariş no 0047712 18.960,00 64.998,48\n14.12.2026 KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ -17.500,00 47.498,48\n15.12.2026 Elektrik ve su faturası -86,14 47.412,34\n16.12.2026 Otomatik ödeme talimatı - sigorta primi -942,00 46.470,34\n17.12.2026 İADE - HASARLI ÜRÜN BEDELİ -5.000,00 41.470,34",
+  "tur": "tablo",
+  "px": 13,
+  "tema": "acik",
+  "hucre": [
+   [
+    "İşlem tarihi",
+    "Açıklama",
+    "Tutar (TL)",
+    "Bakiye (TL)"
+   ],
+   [
+    "02.12.2026",
+    "TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR",
+    "-1.250,00",
+    "48.317,45"
+   ],
+   [
+    "02.12.2026",
+    "SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş.",
+    "12.400,00",
+    "60.717,45"
+   ],
+   [
+    "03.12.2026",
+    "Ofis mobilyası alımı",
+    "-3.899,90",
+    "56.817,55"
+   ],
+   [
+    "03.12.2026",
+    "KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL",
+    "-214,75",
+    "56.602,80"
+   ],
+   [
+    "04.12.2026",
+    "KARGO VE GÖNDERİM ÜCRETİ",
+    "-12,50",
+    "56.590,30"
+   ],
+   [
+    "05.12.2026",
+    "Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ.",
+    "37.500,00",
+    "94.090,30"
+   ],
+   [
+    "07.12.2026",
+    "NAKİT AVANS - ÜSKÜDAR DEPOSU",
+    "-2.000,00",
+    "92.090,30"
+   ],
+   [
+    "08.12.2026",
+    "Fatura ödemesi - doğalgaz (aralık)",
+    "-1.184,32",
+    "90.905,98"
+   ],
+   [
+    "09.12.2026",
+    "İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350",
+    "-20.617,50",
+    "70.288,48"
+   ],
+   [
+    "10.12.2026",
+    "Yıl sonu prim ödemesi",
+    "-25.000,00",
+    "45.288,48"
+   ],
+   [
+    "11.12.2026",
+    "GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK",
+    "750,00",
+    "46.038,48"
+   ],
+   [
+    "12.12.2026",
+    "Sipariş tahsilatı - sipariş no 0047712",
+    "18.960,00",
+    "64.998,48"
+   ],
+   [
+    "14.12.2026",
+    "KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ",
+    "-17.500,00",
+    "47.498,48"
+   ],
+   [
+    "15.12.2026",
+    "Elektrik ve su faturası",
+    "-86,14",
+    "47.412,34"
+   ],
+   [
+    "16.12.2026",
+    "Otomatik ödeme talimatı - sigorta primi",
+    "-942,00",
+    "46.470,34"
+   ],
+   [
+    "17.12.2026",
+    "İADE - HASARLI ÜRÜN BEDELİ",
+    "-5.000,00",
+    "41.470,34"
+   ]
+  ],
+  "dosya": "tablo-calibri13-acik.png",
+  "bayt": 108198
+ },
+ {
+  "ad": "tablo-dejavu12-koyu",
+  "gercek": "Cari Hesap Ekstresi\nÖrnek Kırtasiye Ltd. Şti. - cari kod 0417-5001 · 01.12.2026 - 17.12.2026\nİşlem tarihi Açıklama Tutar (TL) Bakiye (TL)\n02.12.2026 TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR -1.250,00 48.317,45\n02.12.2026 SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş. 12.400,00 60.717,45\n03.12.2026 Ofis mobilyası alımı -3.899,90 56.817,55\n03.12.2026 KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL -214,75 56.602,80\n04.12.2026 KARGO VE GÖNDERİM ÜCRETİ -12,50 56.590,30\n05.12.2026 Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ. 37.500,00 94.090,30\n07.12.2026 NAKİT AVANS - ÜSKÜDAR DEPOSU -2.000,00 92.090,30\n08.12.2026 Fatura ödemesi - doğalgaz (aralık) -1.184,32 90.905,98\n09.12.2026 İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350 -20.617,50 70.288,48\n10.12.2026 Yıl sonu prim ödemesi -25.000,00 45.288,48\n11.12.2026 GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK 750,00 46.038,48\n12.12.2026 Sipariş tahsilatı - sipariş no 0047712 18.960,00 64.998,48\n14.12.2026 KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ -17.500,00 47.498,48\n15.12.2026 Elektrik ve su faturası -86,14 47.412,34\n16.12.2026 Otomatik ödeme talimatı - sigorta primi -942,00 46.470,34\n17.12.2026 İADE - HASARLI ÜRÜN BEDELİ -5.000,00 41.470,34",
+  "tur": "tablo",
+  "px": 12,
+  "tema": "koyu",
+  "hucre": [
+   [
+    "İşlem tarihi",
+    "Açıklama",
+    "Tutar (TL)",
+    "Bakiye (TL)"
+   ],
+   [
+    "02.12.2026",
+    "TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR",
+    "-1.250,00",
+    "48.317,45"
+   ],
+   [
+    "02.12.2026",
+    "SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş.",
+    "12.400,00",
+    "60.717,45"
+   ],
+   [
+    "03.12.2026",
+    "Ofis mobilyası alımı",
+    "-3.899,90",
+    "56.817,55"
+   ],
+   [
+    "03.12.2026",
+    "KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL",
+    "-214,75",
+    "56.602,80"
+   ],
+   [
+    "04.12.2026",
+    "KARGO VE GÖNDERİM ÜCRETİ",
+    "-12,50",
+    "56.590,30"
+   ],
+   [
+    "05.12.2026",
+    "Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ.",
+    "37.500,00",
+    "94.090,30"
+   ],
+   [
+    "07.12.2026",
+    "NAKİT AVANS - ÜSKÜDAR DEPOSU",
+    "-2.000,00",
+    "92.090,30"
+   ],
+   [
+    "08.12.2026",
+    "Fatura ödemesi - doğalgaz (aralık)",
+    "-1.184,32",
+    "90.905,98"
+   ],
+   [
+    "09.12.2026",
+    "İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350",
+    "-20.617,50",
+    "70.288,48"
+   ],
+   [
+    "10.12.2026",
+    "Yıl sonu prim ödemesi",
+    "-25.000,00",
+    "45.288,48"
+   ],
+   [
+    "11.12.2026",
+    "GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK",
+    "750,00",
+    "46.038,48"
+   ],
+   [
+    "12.12.2026",
+    "Sipariş tahsilatı - sipariş no 0047712",
+    "18.960,00",
+    "64.998,48"
+   ],
+   [
+    "14.12.2026",
+    "KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ",
+    "-17.500,00",
+    "47.498,48"
+   ],
+   [
+    "15.12.2026",
+    "Elektrik ve su faturası",
+    "-86,14",
+    "47.412,34"
+   ],
+   [
+    "16.12.2026",
+    "Otomatik ödeme talimatı - sigorta primi",
+    "-942,00",
+    "46.470,34"
+   ],
+   [
+    "17.12.2026",
+    "İADE - HASARLI ÜRÜN BEDELİ",
+    "-5.000,00",
+    "41.470,34"
+   ]
+  ],
+  "dosya": "tablo-dejavu12-koyu.png",
+  "bayt": 119948
+ },
+ {
+  "ad": "tablo-inter14-acik",
+  "gercek": "Cari Hesap Ekstresi\nÖrnek Kırtasiye Ltd. Şti. - cari kod 0417-5001 · 01.12.2026 - 17.12.2026\nİşlem tarihi Açıklama Tutar (TL) Bakiye (TL)\n02.12.2026 TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR -1.250,00 48.317,45\n02.12.2026 SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş. 12.400,00 60.717,45\n03.12.2026 Ofis mobilyası alımı -3.899,90 56.817,55\n03.12.2026 KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL -214,75 56.602,80\n04.12.2026 KARGO VE GÖNDERİM ÜCRETİ -12,50 56.590,30\n05.12.2026 Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ. 37.500,00 94.090,30\n07.12.2026 NAKİT AVANS - ÜSKÜDAR DEPOSU -2.000,00 92.090,30\n08.12.2026 Fatura ödemesi - doğalgaz (aralık) -1.184,32 90.905,98\n09.12.2026 İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350 -20.617,50 70.288,48\n10.12.2026 Yıl sonu prim ödemesi -25.000,00 45.288,48\n11.12.2026 GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK 750,00 46.038,48\n12.12.2026 Sipariş tahsilatı - sipariş no 0047712 18.960,00 64.998,48\n14.12.2026 KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ -17.500,00 47.498,48\n15.12.2026 Elektrik ve su faturası -86,14 47.412,34\n16.12.2026 Otomatik ödeme talimatı - sigorta primi -942,00 46.470,34\n17.12.2026 İADE - HASARLI ÜRÜN BEDELİ -5.000,00 41.470,34",
+  "tur": "tablo",
+  "px": 14,
+  "tema": "acik",
+  "hucre": [
+   [
+    "İşlem tarihi",
+    "Açıklama",
+    "Tutar (TL)",
+    "Bakiye (TL)"
+   ],
+   [
+    "02.12.2026",
+    "TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR",
+    "-1.250,00",
+    "48.317,45"
+   ],
+   [
+    "02.12.2026",
+    "SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş.",
+    "12.400,00",
+    "60.717,45"
+   ],
+   [
+    "03.12.2026",
+    "Ofis mobilyası alımı",
+    "-3.899,90",
+    "56.817,55"
+   ],
+   [
+    "03.12.2026",
+    "KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL",
+    "-214,75",
+    "56.602,80"
+   ],
+   [
+    "04.12.2026",
+    "KARGO VE GÖNDERİM ÜCRETİ",
+    "-12,50",
+    "56.590,30"
+   ],
+   [
+    "05.12.2026",
+    "Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ.",
+    "37.500,00",
+    "94.090,30"
+   ],
+   [
+    "07.12.2026",
+    "NAKİT AVANS - ÜSKÜDAR DEPOSU",
+    "-2.000,00",
+    "92.090,30"
+   ],
+   [
+    "08.12.2026",
+    "Fatura ödemesi - doğalgaz (aralık)",
+    "-1.184,32",
+    "90.905,98"
+   ],
+   [
+    "09.12.2026",
+    "İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350",
+    "-20.617,50",
+    "70.288,48"
+   ],
+   [
+    "10.12.2026",
+    "Yıl sonu prim ödemesi",
+    "-25.000,00",
+    "45.288,48"
+   ],
+   [
+    "11.12.2026",
+    "GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK",
+    "750,00",
+    "46.038,48"
+   ],
+   [
+    "12.12.2026",
+    "Sipariş tahsilatı - sipariş no 0047712",
+    "18.960,00",
+    "64.998,48"
+   ],
+   [
+    "14.12.2026",
+    "KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ",
+    "-17.500,00",
+    "47.498,48"
+   ],
+   [
+    "15.12.2026",
+    "Elektrik ve su faturası",
+    "-86,14",
+    "47.412,34"
+   ],
+   [
+    "16.12.2026",
+    "Otomatik ödeme talimatı - sigorta primi",
+    "-942,00",
+    "46.470,34"
+   ],
+   [
+    "17.12.2026",
+    "İADE - HASARLI ÜRÜN BEDELİ",
+    "-5.000,00",
+    "41.470,34"
+   ]
+  ],
+  "dosya": "tablo-inter14-acik.png",
+  "bayt": 144632
+ },
+ {
+  "ad": "form-inter13-acik",
+  "gercek": "Tedarikçi Bilgileri\nFirma unvanı Öğütçü Ambalaj San. Tic. Ltd. Şti.\nCari kod 40918273\nYetkili kişi Çağrı Öğüt\nDepo 0417 - Kadıköy Çarşı Deposu\nÜrün grubu Karton kutu ve ambalaj malzemeleri\nSipariş kodu SP47 0001 2009 4170 0058\nAçık sipariş tutarı 41.470,34 TL\nBekleyen iade 1.250,00 TL\nAylık alım limiti 15.000,00 TL\nSon güncelleme 17.12.2026 09:42\nDurum Açık - siparişe uygun\nTeslim süresi Kısa (güncelleme: 11.2026)\nİletişim izni E-posta: var, SMS: yok, arama: yok\nSipariş özeti görüntüle Teslimat geçmişi",
+  "tur": "form",
+  "px": 13,
+  "tema": "acik",
+  "dosya": "form-inter13-acik.png",
+  "bayt": 58569
+ },
+ {
+  "ad": "form-arial12-koyu",
+  "gercek": "Tedarikçi Bilgileri\nFirma unvanı Öğütçü Ambalaj San. Tic. Ltd. Şti.\nCari kod 40918273\nYetkili kişi Çağrı Öğüt\nDepo 0417 - Kadıköy Çarşı Deposu\nÜrün grubu Karton kutu ve ambalaj malzemeleri\nSipariş kodu SP47 0001 2009 4170 0058\nAçık sipariş tutarı 41.470,34 TL\nBekleyen iade 1.250,00 TL\nAylık alım limiti 15.000,00 TL\nSon güncelleme 17.12.2026 09:42\nDurum Açık - siparişe uygun\nTeslim süresi Kısa (güncelleme: 11.2026)\nİletişim izni E-posta: var, SMS: yok, arama: yok\nSipariş özeti görüntüle Teslimat geçmişi",
+  "tur": "form",
+  "px": 12,
+  "tema": "koyu",
+  "dosya": "form-arial12-koyu.png",
+  "bayt": 51931
+ },
+ {
+  "ad": "form-calibri14-koyu",
+  "gercek": "Tedarikçi Bilgileri\nFirma unvanı Öğütçü Ambalaj San. Tic. Ltd. Şti.\nCari kod 40918273\nYetkili kişi Çağrı Öğüt\nDepo 0417 - Kadıköy Çarşı Deposu\nÜrün grubu Karton kutu ve ambalaj malzemeleri\nSipariş kodu SP47 0001 2009 4170 0058\nAçık sipariş tutarı 41.470,34 TL\nBekleyen iade 1.250,00 TL\nAylık alım limiti 15.000,00 TL\nSon güncelleme 17.12.2026 09:42\nDurum Açık - siparişe uygun\nTeslim süresi Kısa (güncelleme: 11.2026)\nİletişim izni E-posta: var, SMS: yok, arama: yok\nSipariş özeti görüntüle Teslimat geçmişi",
+  "tur": "form",
+  "px": 14,
+  "tema": "koyu",
+  "dosya": "form-calibri14-koyu.png",
+  "bayt": 55388
+ },
+ {
+  "ad": "not-inter12-acik",
+  "gercek": "Haftalık proje toplantısı - özet notu\nToplantıda son üç aylık sipariş ve teslimat kayıtları gözden geçirilmiş, gecikmelerin büyük bölümünün ambalaj tedarikinden kaynaklandığı görülmüştür.\nGecikmelerin çoğu aynı hafta içinde farklı depolardan çıkan, en çok da küçük partilere bölünmüş ve tek tek yola çıkan gönderilerde yaşanmıştır.\nDepoya ulaşan ürünler kısa süre içinde bayilere kargo ve kurye yoluyla dağıtılmış; alıcıların bir bölümü şehir dışında, bir bölümü de yurt dışındadır.\nTedarikçiyle yapılan görüşmede gecikmenin nedenine ilişkin yazılı açıklama alınamamış, verilen tarihler çelişkili bulunmuştur.\nÖneri: ikinci bir tedarikçiyle görüşülmesi, stok ve adres bilgilerinin güncellenmesi, gerekirse sözleşme kapsamında yazılı bildirim yapılması.",
+  "tur": "not",
+  "px": 12,
+  "tema": "acik",
+  "dosya": "not-inter12-acik.png",
+  "bayt": 53205
+ },
+ {
+  "ad": "not-arial13-koyu",
+  "gercek": "Haftalık proje toplantısı - özet notu\nToplantıda son üç aylık sipariş ve teslimat kayıtları gözden geçirilmiş, gecikmelerin büyük bölümünün ambalaj tedarikinden kaynaklandığı görülmüştür.\nGecikmelerin çoğu aynı hafta içinde farklı depolardan çıkan, en çok da küçük partilere bölünmüş ve tek tek yola çıkan gönderilerde yaşanmıştır.\nDepoya ulaşan ürünler kısa süre içinde bayilere kargo ve kurye yoluyla dağıtılmış; alıcıların bir bölümü şehir dışında, bir bölümü de yurt dışındadır.\nTedarikçiyle yapılan görüşmede gecikmenin nedenine ilişkin yazılı açıklama alınamamış, verilen tarihler çelişkili bulunmuştur.\nÖneri: ikinci bir tedarikçiyle görüşülmesi, stok ve adres bilgilerinin güncellenmesi, gerekirse sözleşme kapsamında yazılı bildirim yapılması.",
+  "tur": "not",
+  "px": 13,
+  "tema": "koyu",
+  "dosya": "not-arial13-koyu.png",
+  "bayt": 59832
+ },
+ {
+  "ad": "not-dejavu11-acik",
+  "gercek": "Haftalık proje toplantısı - özet notu\nToplantıda son üç aylık sipariş ve teslimat kayıtları gözden geçirilmiş, gecikmelerin büyük bölümünün ambalaj tedarikinden kaynaklandığı görülmüştür.\nGecikmelerin çoğu aynı hafta içinde farklı depolardan çıkan, en çok da küçük partilere bölünmüş ve tek tek yola çıkan gönderilerde yaşanmıştır.\nDepoya ulaşan ürünler kısa süre içinde bayilere kargo ve kurye yoluyla dağıtılmış; alıcıların bir bölümü şehir dışında, bir bölümü de yurt dışındadır.\nTedarikçiyle yapılan görüşmede gecikmenin nedenine ilişkin yazılı açıklama alınamamış, verilen tarihler çelişkili bulunmuştur.\nÖneri: ikinci bir tedarikçiyle görüşülmesi, stok ve adres bilgilerinin güncellenmesi, gerekirse sözleşme kapsamında yazılı bildirim yapılması.",
+  "tur": "not",
+  "px": 11,
+  "tema": "acik",
+  "dosya": "not-dejavu11-acik.png",
+  "bayt": 47734
+ },
+ {
+  "ad": "tablo-inter12-acik-125",
+  "gercek": "Cari Hesap Ekstresi\nÖrnek Kırtasiye Ltd. Şti. - cari kod 0417-5001 · 01.12.2026 - 17.12.2026\nİşlem tarihi Açıklama Tutar (TL) Bakiye (TL)\n02.12.2026 TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR -1.250,00 48.317,45\n02.12.2026 SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş. 12.400,00 60.717,45\n03.12.2026 Ofis mobilyası alımı -3.899,90 56.817,55\n03.12.2026 KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL -214,75 56.602,80\n04.12.2026 KARGO VE GÖNDERİM ÜCRETİ -12,50 56.590,30\n05.12.2026 Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ. 37.500,00 94.090,30\n07.12.2026 NAKİT AVANS - ÜSKÜDAR DEPOSU -2.000,00 92.090,30\n08.12.2026 Fatura ödemesi - doğalgaz (aralık) -1.184,32 90.905,98\n09.12.2026 İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350 -20.617,50 70.288,48\n10.12.2026 Yıl sonu prim ödemesi -25.000,00 45.288,48\n11.12.2026 GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK 750,00 46.038,48\n12.12.2026 Sipariş tahsilatı - sipariş no 0047712 18.960,00 64.998,48\n14.12.2026 KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ -17.500,00 47.498,48\n15.12.2026 Elektrik ve su faturası -86,14 47.412,34\n16.12.2026 Otomatik ödeme talimatı - sigorta primi -942,00 46.470,34\n17.12.2026 İADE - HASARLI ÜRÜN BEDELİ -5.000,00 41.470,34",
+  "tur": "tablo",
+  "px": 12,
+  "tema": "acik",
+  "dsf": 1.25,
+  "hucre": [
+   [
+    "İşlem tarihi",
+    "Açıklama",
+    "Tutar (TL)",
+    "Bakiye (TL)"
+   ],
+   [
+    "02.12.2026",
+    "TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR",
+    "-1.250,00",
+    "48.317,45"
+   ],
+   [
+    "02.12.2026",
+    "SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş.",
+    "12.400,00",
+    "60.717,45"
+   ],
+   [
+    "03.12.2026",
+    "Ofis mobilyası alımı",
+    "-3.899,90",
+    "56.817,55"
+   ],
+   [
+    "03.12.2026",
+    "KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL",
+    "-214,75",
+    "56.602,80"
+   ],
+   [
+    "04.12.2026",
+    "KARGO VE GÖNDERİM ÜCRETİ",
+    "-12,50",
+    "56.590,30"
+   ],
+   [
+    "05.12.2026",
+    "Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ.",
+    "37.500,00",
+    "94.090,30"
+   ],
+   [
+    "07.12.2026",
+    "NAKİT AVANS - ÜSKÜDAR DEPOSU",
+    "-2.000,00",
+    "92.090,30"
+   ],
+   [
+    "08.12.2026",
+    "Fatura ödemesi - doğalgaz (aralık)",
+    "-1.184,32",
+    "90.905,98"
+   ],
+   [
+    "09.12.2026",
+    "İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350",
+    "-20.617,50",
+    "70.288,48"
+   ],
+   [
+    "10.12.2026",
+    "Yıl sonu prim ödemesi",
+    "-25.000,00",
+    "45.288,48"
+   ],
+   [
+    "11.12.2026",
+    "GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK",
+    "750,00",
+    "46.038,48"
+   ],
+   [
+    "12.12.2026",
+    "Sipariş tahsilatı - sipariş no 0047712",
+    "18.960,00",
+    "64.998,48"
+   ],
+   [
+    "14.12.2026",
+    "KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ",
+    "-17.500,00",
+    "47.498,48"
+   ],
+   [
+    "15.12.2026",
+    "Elektrik ve su faturası",
+    "-86,14",
+    "47.412,34"
+   ],
+   [
+    "16.12.2026",
+    "Otomatik ödeme talimatı - sigorta primi",
+    "-942,00",
+    "46.470,34"
+   ],
+   [
+    "17.12.2026",
+    "İADE - HASARLI ÜRÜN BEDELİ",
+    "-5.000,00",
+    "41.470,34"
+   ]
+  ],
+  "dosya": "tablo-inter12-acik-125.png",
+  "bayt": 159507
+ },
+ {
+  "ad": "tarama-serif-temiz",
+  "gercek": "ÖRNEK KIRTASİYE VE OFİS ÜRÜNLERİ A.Ş. SATIN ALMA MÜDÜRLÜĞÜ\nSayı: 2026/417-08                                   Tarih: 17.12.2026\nKonu: Kadıköy Çarşı Deposu yıl sonu stok sayımı tutanağı\nDepoda 01.07.2026 - 30.11.2026 döneminde giriş ve çıkışı yapılan ürünler örnekleme yöntemiyle sayılmış, aşağıdaki hususlar tespit edilmiştir.\n1. Üç sevk irsaliyesinde teslim tarihinin fatura tarihinden sonra yazıldığı, stok girişinin ise irsaliye beklenmeden yapıldığı görülmüştür.\n2. Öğütçü Ambalaj Ltd. Şti. firmasından alınan 4.750.000,00 TL tutarındaki siparişte fiyat listesinin güncel olmadığı, 2025 yılı sözleşmesinin dosyada bulunmadığı anlaşılmıştır.\n3. İki teslimatta alıcı imzalarının depo dışında alındığı, ürün sayımının görevli tarafından yapılmadığı belirlenmiştir.\n4. İade edilen ürünlerde stok adedinin sistemde güncellenmediği, raf etiketlerinin değiştirilmediği gözlenmiştir.\nYukarıdaki eksikliklerin giderilmesi için depo sorumlusuna on beş iş günü süre verilmiş, sonuçların yazılı olarak bildirilmesi istenmiştir.\nHazırlayan: Gülşen Işıktaş                    Depo Sorumlusu: İbrahim Çağan Güneş",
+  "tur": "tarama",
+  "dsf": 1.5625,
+  "dosya": "tarama-serif-temiz.png",
+  "bayt": 150097
+ },
+ {
+  "ad": "tarama-serif-egik",
+  "gercek": "ÖRNEK KIRTASİYE VE OFİS ÜRÜNLERİ A.Ş. SATIN ALMA MÜDÜRLÜĞÜ\nSayı: 2026/417-08                                   Tarih: 17.12.2026\nKonu: Kadıköy Çarşı Deposu yıl sonu stok sayımı tutanağı\nDepoda 01.07.2026 - 30.11.2026 döneminde giriş ve çıkışı yapılan ürünler örnekleme yöntemiyle sayılmış, aşağıdaki hususlar tespit edilmiştir.\n1. Üç sevk irsaliyesinde teslim tarihinin fatura tarihinden sonra yazıldığı, stok girişinin ise irsaliye beklenmeden yapıldığı görülmüştür.\n2. Öğütçü Ambalaj Ltd. Şti. firmasından alınan 4.750.000,00 TL tutarındaki siparişte fiyat listesinin güncel olmadığı, 2025 yılı sözleşmesinin dosyada bulunmadığı anlaşılmıştır.\n3. İki teslimatta alıcı imzalarının depo dışında alındığı, ürün sayımının görevli tarafından yapılmadığı belirlenmiştir.\n4. İade edilen ürünlerde stok adedinin sistemde güncellenmediği, raf etiketlerinin değiştirilmediği gözlenmiştir.\nYukarıdaki eksikliklerin giderilmesi için depo sorumlusuna on beş iş günü süre verilmiş, sonuçların yazılı olarak bildirilmesi istenmiştir.\nHazırlayan: Gülşen Işıktaş                    Depo Sorumlusu: İbrahim Çağan Güneş",
+  "tur": "tarama",
+  "dsf": 1.5625,
+  "boz": {
+   "aci": 2.4,
+   "gurultu": 14,
+   "bulanik": 0.6,
+   "jpeg": 0.62
+  },
+  "dosya": "tarama-serif-egik.jpg",
+  "bayt": 196562
+ },
+ {
+  "ad": "tarama-serif-egik-agir",
+  "gercek": "ÖRNEK KIRTASİYE VE OFİS ÜRÜNLERİ A.Ş. SATIN ALMA MÜDÜRLÜĞÜ\nSayı: 2026/417-08                                   Tarih: 17.12.2026\nKonu: Kadıköy Çarşı Deposu yıl sonu stok sayımı tutanağı\nDepoda 01.07.2026 - 30.11.2026 döneminde giriş ve çıkışı yapılan ürünler örnekleme yöntemiyle sayılmış, aşağıdaki hususlar tespit edilmiştir.\n1. Üç sevk irsaliyesinde teslim tarihinin fatura tarihinden sonra yazıldığı, stok girişinin ise irsaliye beklenmeden yapıldığı görülmüştür.\n2. Öğütçü Ambalaj Ltd. Şti. firmasından alınan 4.750.000,00 TL tutarındaki siparişte fiyat listesinin güncel olmadığı, 2025 yılı sözleşmesinin dosyada bulunmadığı anlaşılmıştır.\n3. İki teslimatta alıcı imzalarının depo dışında alındığı, ürün sayımının görevli tarafından yapılmadığı belirlenmiştir.\n4. İade edilen ürünlerde stok adedinin sistemde güncellenmediği, raf etiketlerinin değiştirilmediği gözlenmiştir.\nYukarıdaki eksikliklerin giderilmesi için depo sorumlusuna on beş iş günü süre verilmiş, sonuçların yazılı olarak bildirilmesi istenmiştir.\nHazırlayan: Gülşen Işıktaş                    Depo Sorumlusu: İbrahim Çağan Güneş",
+  "tur": "tarama",
+  "dsf": 1.5625,
+  "boz": {
+   "aci": -4.2,
+   "gurultu": 26,
+   "bulanik": 0.9,
+   "jpeg": 0.45
+  },
+  "dosya": "tarama-serif-egik-agir.jpg",
+  "bayt": 193659
+ },
+ {
+  "ad": "tarama-tablo-egik",
+  "gercek": "Cari Hesap Ekstresi\nÖrnek Kırtasiye Ltd. Şti. - cari kod 0417-5001 · 01.12.2026 - 17.12.2026\nİşlem tarihi Açıklama Tutar (TL) Bakiye (TL)\n02.12.2026 TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR -1.250,00 48.317,45\n02.12.2026 SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş. 12.400,00 60.717,45\n03.12.2026 Ofis mobilyası alımı -3.899,90 56.817,55\n03.12.2026 KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL -214,75 56.602,80\n04.12.2026 KARGO VE GÖNDERİM ÜCRETİ -12,50 56.590,30\n05.12.2026 Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ. 37.500,00 94.090,30\n07.12.2026 NAKİT AVANS - ÜSKÜDAR DEPOSU -2.000,00 92.090,30\n08.12.2026 Fatura ödemesi - doğalgaz (aralık) -1.184,32 90.905,98\n09.12.2026 İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350 -20.617,50 70.288,48\n10.12.2026 Yıl sonu prim ödemesi -25.000,00 45.288,48\n11.12.2026 GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK 750,00 46.038,48\n12.12.2026 Sipariş tahsilatı - sipariş no 0047712 18.960,00 64.998,48\n14.12.2026 KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ -17.500,00 47.498,48\n15.12.2026 Elektrik ve su faturası -86,14 47.412,34\n16.12.2026 Otomatik ödeme talimatı - sigorta primi -942,00 46.470,34\n17.12.2026 İADE - HASARLI ÜRÜN BEDELİ -5.000,00 41.470,34",
+  "tur": "tarama-tablo",
+  "dsf": 1.5625,
+  "hucre": [
+   [
+    "İşlem tarihi",
+    "Açıklama",
+    "Tutar (TL)",
+    "Bakiye (TL)"
+   ],
+   [
+    "02.12.2026",
+    "TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR",
+    "-1.250,00",
+    "48.317,45"
+   ],
+   [
+    "02.12.2026",
+    "SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş.",
+    "12.400,00",
+    "60.717,45"
+   ],
+   [
+    "03.12.2026",
+    "Ofis mobilyası alımı",
+    "-3.899,90",
+    "56.817,55"
+   ],
+   [
+    "03.12.2026",
+    "KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL",
+    "-214,75",
+    "56.602,80"
+   ],
+   [
+    "04.12.2026",
+    "KARGO VE GÖNDERİM ÜCRETİ",
+    "-12,50",
+    "56.590,30"
+   ],
+   [
+    "05.12.2026",
+    "Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ.",
+    "37.500,00",
+    "94.090,30"
+   ],
+   [
+    "07.12.2026",
+    "NAKİT AVANS - ÜSKÜDAR DEPOSU",
+    "-2.000,00",
+    "92.090,30"
+   ],
+   [
+    "08.12.2026",
+    "Fatura ödemesi - doğalgaz (aralık)",
+    "-1.184,32",
+    "90.905,98"
+   ],
+   [
+    "09.12.2026",
+    "İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350",
+    "-20.617,50",
+    "70.288,48"
+   ],
+   [
+    "10.12.2026",
+    "Yıl sonu prim ödemesi",
+    "-25.000,00",
+    "45.288,48"
+   ],
+   [
+    "11.12.2026",
+    "GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK",
+    "750,00",
+    "46.038,48"
+   ],
+   [
+    "12.12.2026",
+    "Sipariş tahsilatı - sipariş no 0047712",
+    "18.960,00",
+    "64.998,48"
+   ],
+   [
+    "14.12.2026",
+    "KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ",
+    "-17.500,00",
+    "47.498,48"
+   ],
+   [
+    "15.12.2026",
+    "Elektrik ve su faturası",
+    "-86,14",
+    "47.412,34"
+   ],
+   [
+    "16.12.2026",
+    "Otomatik ödeme talimatı - sigorta primi",
+    "-942,00",
+    "46.470,34"
+   ],
+   [
+    "17.12.2026",
+    "İADE - HASARLI ÜRÜN BEDELİ",
+    "-5.000,00",
+    "41.470,34"
+   ]
+  ],
+  "boz": {
+   "aci": 1.7,
+   "gurultu": 12,
+   "bulanik": 0.5,
+   "jpeg": 0.6
+  },
+  "dosya": "tarama-tablo-egik.jpg",
+  "bayt": 213850
+ },
+ {
+  "ad": "siparis-inter12-acik",
+  "gercek": "Sipariş Listesi - Depo 0417 Dışa aktar Süzgeç\nSipariş no Müşteri / unvan Ürün Tutar (TL) Teslim tarihi Durum\nS-2026-004417 ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ. Karton kutu 4.750.000,00 18.06.2029 Beklemede\nS-2026-004502 Şükrü Çalışır Yazıcı kartuşu 185.000,00 05.03.2028 Onaylı\nS-2026-004618 GÜNEŞ TARIM ÜRÜNLERİ A.Ş. Sulama hortumu 12.300.000,00 31.12.2027 Onaylı\nS-2026-004733 Ayşe Gül Öztürk Işık Çelik dolap 2.640.000,00 14.09.2036 Gecikmede\nS-2026-004801 ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş. Ahşap palet 8.000.000,00 22.02.2027 Onaylı\nS-2026-004856 İsmail Hakkı Özgüç Toplantı masası 920.500,00 09.11.2029 Yeniden planlandı\nS-2026-004912 ŞENGÖZ MOBİLYA SAN. TİC. Döşeme kumaşı 1.475.250,75 30.04.2028 İptal edildi\nS-2026-005004 Gülşen Işıktaş Kırtasiye seti 45.000,00 - Onaylı\nS-2026-005077 ÜÇGÜL İLAÇ ECZA DEPOSU LTD. Soğutma ünitesi 3.200.000,00 17.08.2027 Onaylı\nS-2026-005130 Hüseyin Çiğdem Köroğlu Yazıcı kartuşu 72.400,00 28.01.2028 Gecikmede\n10 kayıt · toplam tutar 33.588.150,75 TL · güncelleme 17.12.2026 09:42",
+  "tur": "karisik",
+  "px": 12,
+  "tema": "acik",
+  "hucre": [
+   [
+    "Sipariş no",
+    "Müşteri / unvan",
+    "Ürün",
+    "Tutar (TL)",
+    "Teslim tarihi",
+    "Durum"
+   ],
+   [
+    "S-2026-004417",
+    "ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ.",
+    "Karton kutu",
+    "4.750.000,00",
+    "18.06.2029",
+    "Beklemede"
+   ],
+   [
+    "S-2026-004502",
+    "Şükrü Çalışır",
+    "Yazıcı kartuşu",
+    "185.000,00",
+    "05.03.2028",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004618",
+    "GÜNEŞ TARIM ÜRÜNLERİ A.Ş.",
+    "Sulama hortumu",
+    "12.300.000,00",
+    "31.12.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004733",
+    "Ayşe Gül Öztürk Işık",
+    "Çelik dolap",
+    "2.640.000,00",
+    "14.09.2036",
+    "Gecikmede"
+   ],
+   [
+    "S-2026-004801",
+    "ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş.",
+    "Ahşap palet",
+    "8.000.000,00",
+    "22.02.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004856",
+    "İsmail Hakkı Özgüç",
+    "Toplantı masası",
+    "920.500,00",
+    "09.11.2029",
+    "Yeniden planlandı"
+   ],
+   [
+    "S-2026-004912",
+    "ŞENGÖZ MOBİLYA SAN. TİC.",
+    "Döşeme kumaşı",
+    "1.475.250,75",
+    "30.04.2028",
+    "İptal edildi"
+   ],
+   [
+    "S-2026-005004",
+    "Gülşen Işıktaş",
+    "Kırtasiye seti",
+    "45.000,00",
+    "-",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005077",
+    "ÜÇGÜL İLAÇ ECZA DEPOSU LTD.",
+    "Soğutma ünitesi",
+    "3.200.000,00",
+    "17.08.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005130",
+    "Hüseyin Çiğdem Köroğlu",
+    "Yazıcı kartuşu",
+    "72.400,00",
+    "28.01.2028",
+    "Gecikmede"
+   ]
+  ],
+  "dosya": "siparis-inter12-acik.png",
+  "bayt": 96461
+ },
+ {
+  "ad": "siparis-arial12-koyu",
+  "gercek": "Sipariş Listesi - Depo 0417 Dışa aktar Süzgeç\nSipariş no Müşteri / unvan Ürün Tutar (TL) Teslim tarihi Durum\nS-2026-004417 ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ. Karton kutu 4.750.000,00 18.06.2029 Beklemede\nS-2026-004502 Şükrü Çalışır Yazıcı kartuşu 185.000,00 05.03.2028 Onaylı\nS-2026-004618 GÜNEŞ TARIM ÜRÜNLERİ A.Ş. Sulama hortumu 12.300.000,00 31.12.2027 Onaylı\nS-2026-004733 Ayşe Gül Öztürk Işık Çelik dolap 2.640.000,00 14.09.2036 Gecikmede\nS-2026-004801 ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş. Ahşap palet 8.000.000,00 22.02.2027 Onaylı\nS-2026-004856 İsmail Hakkı Özgüç Toplantı masası 920.500,00 09.11.2029 Yeniden planlandı\nS-2026-004912 ŞENGÖZ MOBİLYA SAN. TİC. Döşeme kumaşı 1.475.250,75 30.04.2028 İptal edildi\nS-2026-005004 Gülşen Işıktaş Kırtasiye seti 45.000,00 - Onaylı\nS-2026-005077 ÜÇGÜL İLAÇ ECZA DEPOSU LTD. Soğutma ünitesi 3.200.000,00 17.08.2027 Onaylı\nS-2026-005130 Hüseyin Çiğdem Köroğlu Yazıcı kartuşu 72.400,00 28.01.2028 Gecikmede\n10 kayıt · toplam tutar 33.588.150,75 TL · güncelleme 17.12.2026 09:42",
+  "tur": "karisik",
+  "px": 12,
+  "tema": "koyu",
+  "hucre": [
+   [
+    "Sipariş no",
+    "Müşteri / unvan",
+    "Ürün",
+    "Tutar (TL)",
+    "Teslim tarihi",
+    "Durum"
+   ],
+   [
+    "S-2026-004417",
+    "ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ.",
+    "Karton kutu",
+    "4.750.000,00",
+    "18.06.2029",
+    "Beklemede"
+   ],
+   [
+    "S-2026-004502",
+    "Şükrü Çalışır",
+    "Yazıcı kartuşu",
+    "185.000,00",
+    "05.03.2028",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004618",
+    "GÜNEŞ TARIM ÜRÜNLERİ A.Ş.",
+    "Sulama hortumu",
+    "12.300.000,00",
+    "31.12.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004733",
+    "Ayşe Gül Öztürk Işık",
+    "Çelik dolap",
+    "2.640.000,00",
+    "14.09.2036",
+    "Gecikmede"
+   ],
+   [
+    "S-2026-004801",
+    "ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş.",
+    "Ahşap palet",
+    "8.000.000,00",
+    "22.02.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004856",
+    "İsmail Hakkı Özgüç",
+    "Toplantı masası",
+    "920.500,00",
+    "09.11.2029",
+    "Yeniden planlandı"
+   ],
+   [
+    "S-2026-004912",
+    "ŞENGÖZ MOBİLYA SAN. TİC.",
+    "Döşeme kumaşı",
+    "1.475.250,75",
+    "30.04.2028",
+    "İptal edildi"
+   ],
+   [
+    "S-2026-005004",
+    "Gülşen Işıktaş",
+    "Kırtasiye seti",
+    "45.000,00",
+    "-",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005077",
+    "ÜÇGÜL İLAÇ ECZA DEPOSU LTD.",
+    "Soğutma ünitesi",
+    "3.200.000,00",
+    "17.08.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005130",
+    "Hüseyin Çiğdem Köroğlu",
+    "Yazıcı kartuşu",
+    "72.400,00",
+    "28.01.2028",
+    "Gecikmede"
+   ]
+  ],
+  "dosya": "siparis-arial12-koyu.png",
+  "bayt": 94182
+ },
+ {
+  "ad": "siparis-calibri13-acik",
+  "gercek": "Sipariş Listesi - Depo 0417 Dışa aktar Süzgeç\nSipariş no Müşteri / unvan Ürün Tutar (TL) Teslim tarihi Durum\nS-2026-004417 ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ. Karton kutu 4.750.000,00 18.06.2029 Beklemede\nS-2026-004502 Şükrü Çalışır Yazıcı kartuşu 185.000,00 05.03.2028 Onaylı\nS-2026-004618 GÜNEŞ TARIM ÜRÜNLERİ A.Ş. Sulama hortumu 12.300.000,00 31.12.2027 Onaylı\nS-2026-004733 Ayşe Gül Öztürk Işık Çelik dolap 2.640.000,00 14.09.2036 Gecikmede\nS-2026-004801 ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş. Ahşap palet 8.000.000,00 22.02.2027 Onaylı\nS-2026-004856 İsmail Hakkı Özgüç Toplantı masası 920.500,00 09.11.2029 Yeniden planlandı\nS-2026-004912 ŞENGÖZ MOBİLYA SAN. TİC. Döşeme kumaşı 1.475.250,75 30.04.2028 İptal edildi\nS-2026-005004 Gülşen Işıktaş Kırtasiye seti 45.000,00 - Onaylı\nS-2026-005077 ÜÇGÜL İLAÇ ECZA DEPOSU LTD. Soğutma ünitesi 3.200.000,00 17.08.2027 Onaylı\nS-2026-005130 Hüseyin Çiğdem Köroğlu Yazıcı kartuşu 72.400,00 28.01.2028 Gecikmede\n10 kayıt · toplam tutar 33.588.150,75 TL · güncelleme 17.12.2026 09:42",
+  "tur": "karisik",
+  "px": 13,
+  "tema": "acik",
+  "hucre": [
+   [
+    "Sipariş no",
+    "Müşteri / unvan",
+    "Ürün",
+    "Tutar (TL)",
+    "Teslim tarihi",
+    "Durum"
+   ],
+   [
+    "S-2026-004417",
+    "ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ.",
+    "Karton kutu",
+    "4.750.000,00",
+    "18.06.2029",
+    "Beklemede"
+   ],
+   [
+    "S-2026-004502",
+    "Şükrü Çalışır",
+    "Yazıcı kartuşu",
+    "185.000,00",
+    "05.03.2028",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004618",
+    "GÜNEŞ TARIM ÜRÜNLERİ A.Ş.",
+    "Sulama hortumu",
+    "12.300.000,00",
+    "31.12.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004733",
+    "Ayşe Gül Öztürk Işık",
+    "Çelik dolap",
+    "2.640.000,00",
+    "14.09.2036",
+    "Gecikmede"
+   ],
+   [
+    "S-2026-004801",
+    "ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş.",
+    "Ahşap palet",
+    "8.000.000,00",
+    "22.02.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004856",
+    "İsmail Hakkı Özgüç",
+    "Toplantı masası",
+    "920.500,00",
+    "09.11.2029",
+    "Yeniden planlandı"
+   ],
+   [
+    "S-2026-004912",
+    "ŞENGÖZ MOBİLYA SAN. TİC.",
+    "Döşeme kumaşı",
+    "1.475.250,75",
+    "30.04.2028",
+    "İptal edildi"
+   ],
+   [
+    "S-2026-005004",
+    "Gülşen Işıktaş",
+    "Kırtasiye seti",
+    "45.000,00",
+    "-",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005077",
+    "ÜÇGÜL İLAÇ ECZA DEPOSU LTD.",
+    "Soğutma ünitesi",
+    "3.200.000,00",
+    "17.08.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005130",
+    "Hüseyin Çiğdem Köroğlu",
+    "Yazıcı kartuşu",
+    "72.400,00",
+    "28.01.2028",
+    "Gecikmede"
+   ]
+  ],
+  "dosya": "siparis-calibri13-acik.png",
+  "bayt": 89662
+ },
+ {
+  "ad": "siparis-dejavu11-acik",
+  "gercek": "Sipariş Listesi - Depo 0417 Dışa aktar Süzgeç\nSipariş no Müşteri / unvan Ürün Tutar (TL) Teslim tarihi Durum\nS-2026-004417 ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ. Karton kutu 4.750.000,00 18.06.2029 Beklemede\nS-2026-004502 Şükrü Çalışır Yazıcı kartuşu 185.000,00 05.03.2028 Onaylı\nS-2026-004618 GÜNEŞ TARIM ÜRÜNLERİ A.Ş. Sulama hortumu 12.300.000,00 31.12.2027 Onaylı\nS-2026-004733 Ayşe Gül Öztürk Işık Çelik dolap 2.640.000,00 14.09.2036 Gecikmede\nS-2026-004801 ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş. Ahşap palet 8.000.000,00 22.02.2027 Onaylı\nS-2026-004856 İsmail Hakkı Özgüç Toplantı masası 920.500,00 09.11.2029 Yeniden planlandı\nS-2026-004912 ŞENGÖZ MOBİLYA SAN. TİC. Döşeme kumaşı 1.475.250,75 30.04.2028 İptal edildi\nS-2026-005004 Gülşen Işıktaş Kırtasiye seti 45.000,00 - Onaylı\nS-2026-005077 ÜÇGÜL İLAÇ ECZA DEPOSU LTD. Soğutma ünitesi 3.200.000,00 17.08.2027 Onaylı\nS-2026-005130 Hüseyin Çiğdem Köroğlu Yazıcı kartuşu 72.400,00 28.01.2028 Gecikmede\n10 kayıt · toplam tutar 33.588.150,75 TL · güncelleme 17.12.2026 09:42",
+  "tur": "karisik",
+  "px": 11,
+  "tema": "acik",
+  "hucre": [
+   [
+    "Sipariş no",
+    "Müşteri / unvan",
+    "Ürün",
+    "Tutar (TL)",
+    "Teslim tarihi",
+    "Durum"
+   ],
+   [
+    "S-2026-004417",
+    "ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ.",
+    "Karton kutu",
+    "4.750.000,00",
+    "18.06.2029",
+    "Beklemede"
+   ],
+   [
+    "S-2026-004502",
+    "Şükrü Çalışır",
+    "Yazıcı kartuşu",
+    "185.000,00",
+    "05.03.2028",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004618",
+    "GÜNEŞ TARIM ÜRÜNLERİ A.Ş.",
+    "Sulama hortumu",
+    "12.300.000,00",
+    "31.12.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004733",
+    "Ayşe Gül Öztürk Işık",
+    "Çelik dolap",
+    "2.640.000,00",
+    "14.09.2036",
+    "Gecikmede"
+   ],
+   [
+    "S-2026-004801",
+    "ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş.",
+    "Ahşap palet",
+    "8.000.000,00",
+    "22.02.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004856",
+    "İsmail Hakkı Özgüç",
+    "Toplantı masası",
+    "920.500,00",
+    "09.11.2029",
+    "Yeniden planlandı"
+   ],
+   [
+    "S-2026-004912",
+    "ŞENGÖZ MOBİLYA SAN. TİC.",
+    "Döşeme kumaşı",
+    "1.475.250,75",
+    "30.04.2028",
+    "İptal edildi"
+   ],
+   [
+    "S-2026-005004",
+    "Gülşen Işıktaş",
+    "Kırtasiye seti",
+    "45.000,00",
+    "-",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005077",
+    "ÜÇGÜL İLAÇ ECZA DEPOSU LTD.",
+    "Soğutma ünitesi",
+    "3.200.000,00",
+    "17.08.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005130",
+    "Hüseyin Çiğdem Köroğlu",
+    "Yazıcı kartuşu",
+    "72.400,00",
+    "28.01.2028",
+    "Gecikmede"
+   ]
+  ],
+  "dosya": "siparis-dejavu11-acik.png",
+  "bayt": 84652
+ },
+ {
+  "ad": "siparis-inter13-koyu",
+  "gercek": "Sipariş Listesi - Depo 0417 Dışa aktar Süzgeç\nSipariş no Müşteri / unvan Ürün Tutar (TL) Teslim tarihi Durum\nS-2026-004417 ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ. Karton kutu 4.750.000,00 18.06.2029 Beklemede\nS-2026-004502 Şükrü Çalışır Yazıcı kartuşu 185.000,00 05.03.2028 Onaylı\nS-2026-004618 GÜNEŞ TARIM ÜRÜNLERİ A.Ş. Sulama hortumu 12.300.000,00 31.12.2027 Onaylı\nS-2026-004733 Ayşe Gül Öztürk Işık Çelik dolap 2.640.000,00 14.09.2036 Gecikmede\nS-2026-004801 ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş. Ahşap palet 8.000.000,00 22.02.2027 Onaylı\nS-2026-004856 İsmail Hakkı Özgüç Toplantı masası 920.500,00 09.11.2029 Yeniden planlandı\nS-2026-004912 ŞENGÖZ MOBİLYA SAN. TİC. Döşeme kumaşı 1.475.250,75 30.04.2028 İptal edildi\nS-2026-005004 Gülşen Işıktaş Kırtasiye seti 45.000,00 - Onaylı\nS-2026-005077 ÜÇGÜL İLAÇ ECZA DEPOSU LTD. Soğutma ünitesi 3.200.000,00 17.08.2027 Onaylı\nS-2026-005130 Hüseyin Çiğdem Köroğlu Yazıcı kartuşu 72.400,00 28.01.2028 Gecikmede\n10 kayıt · toplam tutar 33.588.150,75 TL · güncelleme 17.12.2026 09:42",
+  "tur": "karisik",
+  "px": 13,
+  "tema": "koyu",
+  "hucre": [
+   [
+    "Sipariş no",
+    "Müşteri / unvan",
+    "Ürün",
+    "Tutar (TL)",
+    "Teslim tarihi",
+    "Durum"
+   ],
+   [
+    "S-2026-004417",
+    "ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ.",
+    "Karton kutu",
+    "4.750.000,00",
+    "18.06.2029",
+    "Beklemede"
+   ],
+   [
+    "S-2026-004502",
+    "Şükrü Çalışır",
+    "Yazıcı kartuşu",
+    "185.000,00",
+    "05.03.2028",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004618",
+    "GÜNEŞ TARIM ÜRÜNLERİ A.Ş.",
+    "Sulama hortumu",
+    "12.300.000,00",
+    "31.12.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004733",
+    "Ayşe Gül Öztürk Işık",
+    "Çelik dolap",
+    "2.640.000,00",
+    "14.09.2036",
+    "Gecikmede"
+   ],
+   [
+    "S-2026-004801",
+    "ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş.",
+    "Ahşap palet",
+    "8.000.000,00",
+    "22.02.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004856",
+    "İsmail Hakkı Özgüç",
+    "Toplantı masası",
+    "920.500,00",
+    "09.11.2029",
+    "Yeniden planlandı"
+   ],
+   [
+    "S-2026-004912",
+    "ŞENGÖZ MOBİLYA SAN. TİC.",
+    "Döşeme kumaşı",
+    "1.475.250,75",
+    "30.04.2028",
+    "İptal edildi"
+   ],
+   [
+    "S-2026-005004",
+    "Gülşen Işıktaş",
+    "Kırtasiye seti",
+    "45.000,00",
+    "-",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005077",
+    "ÜÇGÜL İLAÇ ECZA DEPOSU LTD.",
+    "Soğutma ünitesi",
+    "3.200.000,00",
+    "17.08.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005130",
+    "Hüseyin Çiğdem Köroğlu",
+    "Yazıcı kartuşu",
+    "72.400,00",
+    "28.01.2028",
+    "Gecikmede"
+   ]
+  ],
+  "dosya": "siparis-inter13-koyu.png",
+  "bayt": 107943
+ },
+ {
+  "ad": "siparis-arial14-acik-125",
+  "gercek": "Sipariş Listesi - Depo 0417 Dışa aktar Süzgeç\nSipariş no Müşteri / unvan Ürün Tutar (TL) Teslim tarihi Durum\nS-2026-004417 ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ. Karton kutu 4.750.000,00 18.06.2029 Beklemede\nS-2026-004502 Şükrü Çalışır Yazıcı kartuşu 185.000,00 05.03.2028 Onaylı\nS-2026-004618 GÜNEŞ TARIM ÜRÜNLERİ A.Ş. Sulama hortumu 12.300.000,00 31.12.2027 Onaylı\nS-2026-004733 Ayşe Gül Öztürk Işık Çelik dolap 2.640.000,00 14.09.2036 Gecikmede\nS-2026-004801 ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş. Ahşap palet 8.000.000,00 22.02.2027 Onaylı\nS-2026-004856 İsmail Hakkı Özgüç Toplantı masası 920.500,00 09.11.2029 Yeniden planlandı\nS-2026-004912 ŞENGÖZ MOBİLYA SAN. TİC. Döşeme kumaşı 1.475.250,75 30.04.2028 İptal edildi\nS-2026-005004 Gülşen Işıktaş Kırtasiye seti 45.000,00 - Onaylı\nS-2026-005077 ÜÇGÜL İLAÇ ECZA DEPOSU LTD. Soğutma ünitesi 3.200.000,00 17.08.2027 Onaylı\nS-2026-005130 Hüseyin Çiğdem Köroğlu Yazıcı kartuşu 72.400,00 28.01.2028 Gecikmede\n10 kayıt · toplam tutar 33.588.150,75 TL · güncelleme 17.12.2026 09:42",
+  "tur": "karisik",
+  "px": 14,
+  "tema": "acik",
+  "dsf": 1.25,
+  "hucre": [
+   [
+    "Sipariş no",
+    "Müşteri / unvan",
+    "Ürün",
+    "Tutar (TL)",
+    "Teslim tarihi",
+    "Durum"
+   ],
+   [
+    "S-2026-004417",
+    "ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ.",
+    "Karton kutu",
+    "4.750.000,00",
+    "18.06.2029",
+    "Beklemede"
+   ],
+   [
+    "S-2026-004502",
+    "Şükrü Çalışır",
+    "Yazıcı kartuşu",
+    "185.000,00",
+    "05.03.2028",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004618",
+    "GÜNEŞ TARIM ÜRÜNLERİ A.Ş.",
+    "Sulama hortumu",
+    "12.300.000,00",
+    "31.12.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004733",
+    "Ayşe Gül Öztürk Işık",
+    "Çelik dolap",
+    "2.640.000,00",
+    "14.09.2036",
+    "Gecikmede"
+   ],
+   [
+    "S-2026-004801",
+    "ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş.",
+    "Ahşap palet",
+    "8.000.000,00",
+    "22.02.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-004856",
+    "İsmail Hakkı Özgüç",
+    "Toplantı masası",
+    "920.500,00",
+    "09.11.2029",
+    "Yeniden planlandı"
+   ],
+   [
+    "S-2026-004912",
+    "ŞENGÖZ MOBİLYA SAN. TİC.",
+    "Döşeme kumaşı",
+    "1.475.250,75",
+    "30.04.2028",
+    "İptal edildi"
+   ],
+   [
+    "S-2026-005004",
+    "Gülşen Işıktaş",
+    "Kırtasiye seti",
+    "45.000,00",
+    "-",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005077",
+    "ÜÇGÜL İLAÇ ECZA DEPOSU LTD.",
+    "Soğutma ünitesi",
+    "3.200.000,00",
+    "17.08.2027",
+    "Onaylı"
+   ],
+   [
+    "S-2026-005130",
+    "Hüseyin Çiğdem Köroğlu",
+    "Yazıcı kartuşu",
+    "72.400,00",
+    "28.01.2028",
+    "Gecikmede"
+   ]
+  ],
+  "dosya": "siparis-arial14-acik-125.png",
+  "bayt": 151813
+ },
+ {
+  "ad": "eng-inter12-acik",
+  "gercek": "Purchase order confirmation - export shipment\nWe acknowledge receipt of your request dated 14 December 2026 to deliver 248 boxes of printer paper, valued at USD 24,850.00, to Maxwell and Quincy Exports Ltd.\nThe freight forwarder is Westbrook Express Logistics, New York; shipping charges will be shared equally between the buyer and the supplier.\nPlease review the attached delivery questionnaire, fix the warehouse address box and sign every page before the weekly cut-off on Wednesday.\nOrders exceeding the weekly quota require explicit approval from the purchasing manager and a quality check by the back office.",
+  "tur": "ingilizce",
+  "px": 12,
+  "tema": "acik",
+  "dosya": "eng-inter12-acik.png",
+  "bayt": 46906
+ },
+ {
+  "ad": "eng-arial13-koyu",
+  "gercek": "Purchase order confirmation - export shipment\nWe acknowledge receipt of your request dated 14 December 2026 to deliver 248 boxes of printer paper, valued at USD 24,850.00, to Maxwell and Quincy Exports Ltd.\nThe freight forwarder is Westbrook Express Logistics, New York; shipping charges will be shared equally between the buyer and the supplier.\nPlease review the attached delivery questionnaire, fix the warehouse address box and sign every page before the weekly cut-off on Wednesday.\nOrders exceeding the weekly quota require explicit approval from the purchasing manager and a quality check by the back office.",
+  "tur": "ingilizce",
+  "px": 13,
+  "tema": "koyu",
+  "dosya": "eng-arial13-koyu.png",
+  "bayt": 52846
+ },
+ {
+  "ad": "karma-inter12-acik",
+  "gercek": "Dış ticaret işlemi - sevkiyat özeti\nMüşteri Gülöz Tekstil A.Ş. adına Westbrook Express Logistics üzerinden 248.500,00 USD tutarında door-to-door shipment planlanmıştır.\nYükleme belgeleri (bill of lading, packing list, commercial invoice) eksiksiz hazırlanmış; purchase order onayı 14.12.2026 tarihinde gönderilmiştir.\nÜrün kataloğu güncel değil; quality birimi ek belge istedi, sipariş \"pending review\" statüsünde bekliyor.\nKur farkı için fixed price anlaşması yapılmadı; müşteri güncel kurdan (41,2350) fiyat talep etti.",
+  "tur": "karma",
+  "px": 12,
+  "tema": "acik",
+  "dosya": "karma-inter12-acik.png",
+  "bayt": 40705
+ },
+ {
+  "ad": "karma-calibri13-koyu",
+  "gercek": "Dış ticaret işlemi - sevkiyat özeti\nMüşteri Gülöz Tekstil A.Ş. adına Westbrook Express Logistics üzerinden 248.500,00 USD tutarında door-to-door shipment planlanmıştır.\nYükleme belgeleri (bill of lading, packing list, commercial invoice) eksiksiz hazırlanmış; purchase order onayı 14.12.2026 tarihinde gönderilmiştir.\nÜrün kataloğu güncel değil; quality birimi ek belge istedi, sipariş \"pending review\" statüsünde bekliyor.\nKur farkı için fixed price anlaşması yapılmadı; müşteri güncel kurdan (41,2350) fiyat talep etti.",
+  "tur": "karma",
+  "px": 13,
+  "tema": "koyu",
+  "dosya": "karma-calibri13-koyu.png",
+  "bayt": 38436
+ },
+ {
+  "ad": "tarama-iki-sutun",
+  "gercek": "Haftalık proje toplantısı - özet notu\nToplantıda son üç aylık sipariş ve teslimat kayıtları gözden geçirilmiş, gecikmelerin büyük bölümünün ambalaj tedarikinden kaynaklandığı görülmüştür.\nGecikmelerin çoğu aynı hafta içinde farklı depolardan çıkan, en çok da küçük partilere bölünmüş ve tek tek yola çıkan gönderilerde yaşanmıştır.\nDepoya ulaşan ürünler kısa süre içinde bayilere kargo ve kurye yoluyla dağıtılmış; alıcıların bir bölümü şehir dışında, bir bölümü de yurt dışındadır.\nTedarikçiyle yapılan görüşmede gecikmenin nedenine ilişkin yazılı açıklama alınamamış, verilen tarihler çelişkili bulunmuştur.\nÖneri: ikinci bir tedarikçiyle görüşülmesi, stok ve adres bilgilerinin güncellenmesi, gerekirse sözleşme kapsamında yazılı bildirim yapılması.\n1. Üç sevk irsaliyesinde teslim tarihinin fatura tarihinden sonra yazıldığı, stok girişinin ise irsaliye beklenmeden yapıldığı görülmüştür.\n2. Öğütçü Ambalaj Ltd. Şti. firmasından alınan 4.750.000,00 TL tutarındaki siparişte fiyat listesinin güncel olmadığı, 2025 yılı sözleşmesinin dosyada bulunmadığı anlaşılmıştır.",
+  "tur": "tarama-sutun",
+  "dsf": 1.5625,
+  "dosya": "tarama-iki-sutun.png",
+  "bayt": 132710
+ },
+ {
+  "ad": "tamekran-1920",
+  "gercek": "Cari Hesap Ekstresi\nÖrnek Kırtasiye Ltd. Şti. - cari kod 0417-5001 · 01.12.2026 - 17.12.2026\nİşlem tarihi Açıklama Tutar (TL) Bakiye (TL)\n02.12.2026 TEDARİKÇİ ÖDEMESİ - ÖZGE ÇAĞLAR -1.250,00 48.317,45\n02.12.2026 SATIŞ TAHSİLATI - IŞIK İNŞAAT A.Ş. 12.400,00 60.717,45\n03.12.2026 Ofis mobilyası alımı -3.899,90 56.817,55\n03.12.2026 KIRTASİYE GİDERİ - ŞİŞLİ KIRTASİYE İSTANBUL -214,75 56.602,80\n04.12.2026 KARGO VE GÖNDERİM ÜCRETİ -12,50 56.590,30\n05.12.2026 Toptan satış - AĞAOĞLU GIDA SAN. TİC. LTD. ŞTİ. 37.500,00 94.090,30\n07.12.2026 NAKİT AVANS - ÜSKÜDAR DEPOSU -2.000,00 92.090,30\n08.12.2026 Fatura ödemesi - doğalgaz (aralık) -1.184,32 90.905,98\n09.12.2026 İTHAL ÜRÜN ALIMI 500,00 USD KUR 41,2350 -20.617,50 70.288,48\n10.12.2026 Yıl sonu prim ödemesi -25.000,00 45.288,48\n11.12.2026 GELEN ÖDEME - GÜLŞEN YILDIZ ÖZTÜRK 750,00 46.038,48\n12.12.2026 Sipariş tahsilatı - sipariş no 0047712 18.960,00 64.998,48\n14.12.2026 KİRA ÖDEMESİ - ARALIK - HÜSEYİN ŞENGÖZ -17.500,00 47.498,48\n15.12.2026 Elektrik ve su faturası -86,14 47.412,34\n16.12.2026 Otomatik ödeme talimatı - sigorta primi -942,00 46.470,34\n17.12.2026 İADE - HASARLI ÜRÜN BEDELİ -5.000,00 41.470,34\nSipariş Listesi - Depo 0417 Dışa aktar Süzgeç\nSipariş no Müşteri / unvan Ürün Tutar (TL) Teslim tarihi Durum\nS-2026-004417 ÖĞÜTÇÜ AMBALAJ SAN. TİC. LTD. ŞTİ. Karton kutu 4.750.000,00 18.06.2029 Beklemede\nS-2026-004502 Şükrü Çalışır Yazıcı kartuşu 185.000,00 05.03.2028 Onaylı\nS-2026-004618 GÜNEŞ TARIM ÜRÜNLERİ A.Ş. Sulama hortumu 12.300.000,00 31.12.2027 Onaylı\nS-2026-004733 Ayşe Gül Öztürk Işık Çelik dolap 2.640.000,00 14.09.2036 Gecikmede\nS-2026-004801 ÇAĞDAŞ LOJİSTİK VE DIŞ TİC. A.Ş. Ahşap palet 8.000.000,00 22.02.2027 Onaylı\nS-2026-004856 İsmail Hakkı Özgüç Toplantı masası 920.500,00 09.11.2029 Yeniden planlandı\nS-2026-004912 ŞENGÖZ MOBİLYA SAN. TİC. Döşeme kumaşı 1.475.250,75 30.04.2028 İptal edildi\nS-2026-005004 Gülşen Işıktaş Kırtasiye seti 45.000,00 - Onaylı\nS-2026-005077 ÜÇGÜL İLAÇ ECZA DEPOSU LTD. Soğutma ünitesi 3.200.000,00 17.08.2027 Onaylı\nS-2026-005130 Hüseyin Çiğdem Köroğlu Yazıcı kartuşu 72.400,00 28.01.2028 Gecikmede\n10 kayıt · toplam tutar 33.588.150,75 TL · güncelleme 17.12.2026 09:42\nTedarikçi Bilgileri\nFirma unvanı Öğütçü Ambalaj San. Tic. Ltd. Şti.\nCari kod 40918273\nYetkili kişi Çağrı Öğüt\nDepo 0417 - Kadıköy Çarşı Deposu\nÜrün grubu Karton kutu ve ambalaj malzemeleri\nSipariş kodu SP47 0001 2009 4170 0058\nAçık sipariş tutarı 41.470,34 TL\nBekleyen iade 1.250,00 TL\nAylık alım limiti 15.000,00 TL\nSon güncelleme 17.12.2026 09:42\nDurum Açık - siparişe uygun\nTeslim süresi Kısa (güncelleme: 11.2026)\nİletişim izni E-posta: var, SMS: yok, arama: yok\nSipariş özeti görüntüle Teslimat geçmişi\nHaftalık proje toplantısı - özet notu\nToplantıda son üç aylık sipariş ve teslimat kayıtları gözden geçirilmiş, gecikmelerin büyük bölümünün ambalaj tedarikinden kaynaklandığı görülmüştür.\nGecikmelerin çoğu aynı hafta içinde farklı depolardan çıkan, en çok da küçük partilere bölünmüş ve tek tek yola çıkan gönderilerde yaşanmıştır.\nDepoya ulaşan ürünler kısa süre içinde bayilere kargo ve kurye yoluyla dağıtılmış; alıcıların bir bölümü şehir dışında, bir bölümü de yurt dışındadır.\nTedarikçiyle yapılan görüşmede gecikmenin nedenine ilişkin yazılı açıklama alınamamış, verilen tarihler çelişkili bulunmuştur.\nÖneri: ikinci bir tedarikçiyle görüşülmesi, stok ve adres bilgilerinin güncellenmesi, gerekirse sözleşme kapsamında yazılı bildirim yapılması.\nDış ticaret işlemi - sevkiyat özeti\nMüşteri Gülöz Tekstil A.Ş. adına Westbrook Express Logistics üzerinden 248.500,00 USD tutarında door-to-door shipment planlanmıştır.\nYükleme belgeleri (bill of lading, packing list, commercial invoice) eksiksiz hazırlanmış; purchase order onayı 14.12.2026 tarihinde gönderilmiştir.\nÜrün kataloğu güncel değil; quality birimi ek belge istedi, sipariş \"pending review\" statüsünde bekliyor.\nKur farkı için fixed price anlaşması yapılmadı; müşteri güncel kurdan (41,2350) fiyat talep etti.",
+  "tur": "tamekran",
+  "dsf": 1,
+  "gorunum": [
+   1960,
+   1120
+  ],
+  "dosya": "tamekran-1920.png",
+  "bayt": 381529
+ }
+]

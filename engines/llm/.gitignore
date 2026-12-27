@@ -1,0 +1,11 @@
+# build output and dependencies: regenerate with `npm ci && node build.mjs`
+node_modules/
+dist/
+# generated test page and test results: regenerate with `npm test`
+test/out/
+# optional large random-weight models and tool downloads (tools/make_models.sh --buyuk)
+tools/dl/
+tools/venv/
+test/models/rand-*.gguf
+# the page template is a source file
+!test/page.html

@@ -1,0 +1,48 @@
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build engines
+        run: npm run build:engines
+      - name: Build the runtime-only demo (engines + OCR data, no models)
+        run: npm run build:runtime -- --out=site/_build --ad=demo.html
+      - name: Assemble the site
+        run: |
+          cp site/index.html site/_build/index.html
+          mkdir -p site/_build/img && cp docs/img/*.png site/_build/img/
+          touch site/_build/.nojekyll
+          ls -la site/_build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/_build
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,75 @@
+{
+ "surum": "1.0.0",
+ "aciklama": "STANDARD edition: Qwen3.5-0.8B Q4_K_M (no vision projector; images go through OCR + the language model) + multilingual-e5-small q8 + dinov2-small q8 + Tesseract tur/eng. Paths in 'kaynaklar' are relative to this file; real models are expected under models/real/ (node models/fetch.mjs --set=standart). Build: node core/build/build.mjs --manifest=models/manifest.standart.json --mod=tam --hazirla=0 --out=dist/YZ_Cekirdek_v1.0.0_Standart.html",
+ "roller": {
+  "llm": {
+   "id": "qwen3.5-0.8b-q4_k_m",
+   "dosya": "m/qwen35-0.8b/model.gguf",
+   "mmproj": null,
+   "n_ctx": 4096,
+   "sablon": "gguf",
+   "lora": null,
+   "dusunme": false,
+   "varsayilan": {
+    "sicaklik": 0.3,
+    "ustP": 0.9
+   },
+   "varsayilanCikar": {
+    "sicaklik": 0
+   },
+   "gorsel": {
+    "azamiKenar": 512,
+    "yol": "oto"
+   }
+  },
+  "embed": {
+   "id": "multilingual-e5-small-q8",
+   "tur": "onnx",
+   "dosyalar": [
+    "m/e5-small/config.json",
+    "m/e5-small/tokenizer.json",
+    "m/e5-small/tokenizer_config.json",
+    "m/e5-small/onnx/model_quantized.onnx"
+   ],
+   "boyut": 384,
+   "onek": {
+    "sorgu": "query: ",
+    "belge": "passage: "
+   },
+   "havuzlama": "mean"
+  },
+  "imgEmbed": {
+   "id": "dinov2-small-q8",
+   "tur": "onnx",
+   "dosyalar": [
+    "m/dinov2-small/config.json",
+    "m/dinov2-small/preprocessor_config.json",
+    "m/dinov2-small/onnx/model_quantized.onnx"
+   ],
+   "boyut": 384,
+   "havuzlama": "cls"
+  },
+  "ocr": {
+   "diller": [
+    "tur",
+    "eng"
+   ],
+   "dosyalar": [
+    "m/tess/tur.traineddata.gz",
+    "m/tess/eng.traineddata.gz"
+   ]
+  }
+ },
+ "kaynaklar": {
+  "m/qwen35-0.8b/model.gguf": "real/unsloth_Qwen3.5-0.8B-GGUF/Qwen3.5-0.8B-Q4_K_M.gguf",
+  "m/e5-small/config.json": "real/Xenova_multilingual-e5-small/config.json",
+  "m/e5-small/tokenizer.json": "real/Xenova_multilingual-e5-small/tokenizer.json",
+  "m/e5-small/tokenizer_config.json": "real/Xenova_multilingual-e5-small/tokenizer_config.json",
+  "m/e5-small/onnx/model_quantized.onnx": "real/Xenova_multilingual-e5-small/onnx/model_quantized.onnx",
+  "m/dinov2-small/config.json": "real/Xenova_dinov2-small/config.json",
+  "m/dinov2-small/preprocessor_config.json": "real/Xenova_dinov2-small/preprocessor_config.json",
+  "m/dinov2-small/onnx/model_quantized.onnx": "real/Xenova_dinov2-small/onnx/model_quantized.onnx",
+  "m/tess/tur.traineddata.gz": "../engines/ocr/dist/tur.traineddata.gz",
+  "m/tess/eng.traineddata.gz": "../engines/ocr/dist/eng.traineddata.gz"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "hidden_size": 32,
+ "image_size": 32,
+ "model_type": "dinov2",
+ "num_attention_heads": 4,
+ "num_channels": 3,
+ "num_hidden_layers": 1,
+ "patch_size": 8
+}

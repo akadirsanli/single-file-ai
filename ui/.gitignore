@@ -1,0 +1,7 @@
+ui.js
+dist/
+shots/
+shots-en/
+test/gecici/
+test/sonuc.json
+node_modules/

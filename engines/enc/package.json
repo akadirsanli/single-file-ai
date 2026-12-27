@@ -1,0 +1,17 @@
+{
+  "name": "yz-cekirdek-enc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "single-file-ai enc engine (transformers.js + onnxruntime-web, static embeddings, worker pool)",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "node build.mjs",
+    "models": "python3 test/gen_models.py",
+    "test": "node build.mjs && node test/test.mjs",
+    "bench": "node test/bench.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "esbuild": "0.28.2"
+  }
+}

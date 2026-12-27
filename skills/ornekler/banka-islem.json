@@ -1,0 +1,51 @@
+{
+  "ad": "Bank transaction: category, counterparty, risk routing",
+  "aciklama": "Extracts the IBAN and the amount from the transaction description, classifies the category zero-shot, extracts the counterparty with the language model, computes risk flags with rules and routes the row to the inceleme (review) / izleme (watch) / normal queue. The sample rows are synthetic. Labels, rule outputs and LLM instructions are kept in Turkish because the sample data is Turkish.",
+  "girdiAlanlari": ["aciklama", "tutar"],
+  "ornekGirdi": [
+    { "aciklama": "FAST GÖNDEREN: AHMET YILMAZ TR33 0006 1005 1978 6457 8413 26 KİRA ÖDEMESİ MART", "tutar": "18.500,00 TL" },
+    { "aciklama": "EFT ALICI: KUZEY KRİPTO VARLIK ALIM SATIM A.Ş. YATIRIM", "tutar": "750.000,00 TL" },
+    { "aciklama": "MAAŞ ÖDEMESİ ŞUBAT DENİZ İNŞAAT LTD. ŞTİ.", "tutar": "42.350,75 TL" },
+    { "aciklama": "NAKİT ÇEKİM ATM KADIKÖY", "tutar": "50.000 TL" }
+  ],
+  "adimlar": [
+    { "tur": "kural", "ad": "Extract IBAN", "girdi": "aciklama", "fn": "iban", "cikti": "iban" },
+    { "tur": "kural", "ad": "Parse amount to number", "girdi": "tutar", "fn": "tutar", "cikti": "tutarSayi" },
+    { "tur": "siniflandir", "ad": "Category", "girdi": "aciklama", "cikti": "kategori",
+      "etiketler": ["kira", "maaş", "fatura", "kripto varlık", "bahis / şans oyunu", "nakit işlem", "ticari ödeme", "diğer"],
+      "aciklamalar": {
+        "kira": "kira ödemesi, ev kirası, işyeri kirası, aidat",
+        "maaş": "maaş ödemesi, ücret, bordro, personel ödemesi",
+        "fatura": "elektrik, su, doğalgaz, telefon, internet faturası ödemesi",
+        "kripto varlık": "kripto para, bitcoin, kripto varlık alım satım platformu, borsa",
+        "bahis / şans oyunu": "bahis, iddaa, şans oyunu, kumar, casino",
+        "nakit işlem": "nakit çekim, nakit yatırma, ATM, kasa, elden",
+        "ticari ödeme": "mal bedeli, fatura karşılığı ticari ödeme, tedarikçi, sipariş avansı",
+        "diğer": "diğer, belirsiz, kişisel transfer"
+      } },
+    { "tur": "cikar", "ad": "Counterparty", "girdi": "aciklama", "yay": true,
+      "talimat": "Banka işlem açıklamasından karşı tarafın (gönderen ya da alıcı kişi/şirket) adını ve işlem türünü çıkar. Bilgi yoksa boş bırak.",
+      "sema": { "type": "object",
+        "properties": {
+          "karsiTaraf": { "type": "string", "description": "Karşı tarafın adı ya da unvanı" },
+          "islemTuru": { "type": "string", "enum": ["havale", "eft", "fast", "nakit", "kart", "diğer"] }
+        },
+        "required": ["karsiTaraf", "islemTuru"] } },
+    { "tur": "kural", "ad": "Risk flags", "cikti": "riskIsaretleri", "hepsi": true,
+      "kurallar": [
+        { "eger": { "alan": "tutarSayi", "op": "buyukEsit", "deger": 250000 }, "ise": "yüksek tutar" },
+        { "eger": { "hepsi": [ { "alan": "tutarSayi", "op": "buyukEsit", "deger": 50000 }, { "alan": "tutarSayi", "fn": "yuvarlakMi", "arg": [10000], "op": "dogru" } ] }, "ise": "yuvarlak tutar" },
+        { "eger": { "biri": [ { "alan": "kategori", "op": "esit", "deger": "kripto varlık" }, { "alan": "aciklama", "op": "regex", "deger": "kripto|bitcoin|\\bbtc\\b|usdt", "sade": true } ] }, "ise": "kripto" },
+        { "eger": { "alan": "aciklama", "op": "regex", "deger": "\\b(nakit|elden|kasa)\\b", "sade": true }, "ise": "nakit" },
+        { "eger": { "alan": "kategori", "op": "esit", "deger": "bahis / şans oyunu" }, "ise": "bahis" },
+        { "eger": { "hepsi": [ { "alan": "iban", "op": "dolu" }, { "alan": "iban", "fn": "ibanGecerli", "op": "yanlis" } ] }, "ise": "geçersiz IBAN" }
+      ] },
+    { "tur": "js", "ad": "Risk score", "ifade": "Math.min(100, riskIsaretleri.length * 30 + (tutarSayi >= 1000000 ? 20 : 0))", "cikti": "riskPuani" },
+    { "tur": "yonlendir", "ad": "Queue", "girdi": "aciklama", "cikti": "kuyruk", "skorAlani": false,
+      "rotalar": [
+        { "ad": "inceleme", "kosul": { "alan": "riskPuani", "op": "buyukEsit", "deger": 60 } },
+        { "ad": "izleme", "kosul": { "alan": "riskPuani", "op": "buyukEsit", "deger": 30 } },
+        { "ad": "normal", "kosul": true }
+      ] }
+  ]
+}

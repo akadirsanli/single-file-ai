@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src blob:; style-src 'unsafe-inline'; img-src blob: data:; connect-src blob:">
+<title>YZ Çekirdek: OCR test page</title>
+<style>
+  body { font: 14px/1.4 system-ui, sans-serif; margin: 16px; color: #1b2430; background: #f6f7f9; }
+  h1 { font-size: 18px; margin: 0 0 8px; }
+  .kutu { background: #fff; border: 1px solid #d5dae1; border-radius: 6px; padding: 12px; margin-bottom: 12px; }
+  .sira { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  #sahne { position: relative; display: inline-block; max-width: 100%; }
+  #sahne canvas { max-width: 100%; display: block; }
+  pre { white-space: pre-wrap; background: #0f1720; color: #e6edf3; padding: 10px; border-radius: 6px; max-height: 320px; overflow: auto; }
+  table { border-collapse: collapse; } td { border: 1px solid #c9d0d9; padding: 2px 6px; font-size: 12px; }
+  #cubuk { height: 6px; background: #e3e7ec; border-radius: 3px; overflow: hidden; } #cubuk i { display: block; height: 100%; width: 0; background: #1f6feb; }
+  button { padding: 6px 12px; }
+</style>
+</head>
+<body>
+<h1>OCR test page (tesseract, tur+eng), no internet</h1>
+<div class="kutu sira">
+  <input type="file" id="dosya" accept="image/*">
+  <span>or paste an image here (Ctrl+V)</span>
+  <label>Mode <select id="mod"><option value="oto">auto</option><option value="ekran">screenshot</option><option value="belge">document / scan</option><option value="tablo">table</option></select></label>
+  <label><input type="checkbox" id="ikili"> Otsu binarisation</label>
+  <button id="durdur" disabled>Stop</button>
+</div>
+<div class="kutu"><div id="cubuk"><i></i></div><div id="durum">The engine opens on first use.</div></div>
+<div class="kutu"><div id="sahne"><canvas id="tuval" width="10" height="10"></canvas></div></div>
+<div class="kutu"><pre id="metin"></pre><div id="tablo"></div></div>
+
+<!--__VARLIKLAR__-->
+<script>
+(function () {
+  'use strict';
+  /*__CLIENT__*/
+
+  // --- mimics the kernel store: build Blobs from the base64 script tags
+  function b64Bayt(s) {
+    if (Uint8Array.fromBase64) return Uint8Array.fromBase64(s);
+    var bin = atob(s), u = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+    return u;
+  }
+  var depo = {};
+  document.querySelectorAll('script[type="application/x-yz-varlik"]').forEach(function (el) {
+    depo[el.dataset.ad] = new Blob([b64Bayt(el.textContent)]);
+    el.remove();
+  });
+  var workerKod = depo['rt/ocr/worker.js'];
+  delete depo['rt/ocr/worker.js'];
+
+  function yeniIstemci(ek) {
+    var v = Object.assign({}, depo);
+    if (ek && ek.haric) ek.haric.forEach(function (a) { delete v[a]; });
+    return ocrIstemci({ workerKod: workerKod, varliklar: v, ayar: (ek && ek.ayar) || {} });
+  }
+  var ocr = yeniIstemci();
+  var $ = function (id) { return document.getElementById(id); };
+  var denetim = null;
+
+  async function calistir(blob) {
+    var bmp = await createImageBitmap(blob);
+    var tuval = $('tuval'); tuval.width = bmp.width; tuval.height = bmp.height;
+    var ctx = tuval.getContext('2d'); ctx.drawImage(bmp, 0, 0);
+    denetim = new AbortController(); $('durdur').disabled = false;
+    $('durum').textContent = 'Reading…'; $('metin').textContent = ''; $('tablo').textContent = '';
+    try {
+      var r = await ocr.oku(blob, { mod: $('mod').value, ikili: $('ikili').checked }, {
+        sinyal: denetim.signal,
+        ilerleme: function (p) { $('cubuk').firstChild.style.width = Math.round((p.asama === 'tanima' ? 0.1 + 0.9 * p.oran : 0.05) * 100) + '%'; }
+      });
+      $('cubuk').firstChild.style.width = '100%';
+      $('durum').textContent = r.kelimeler.length + ' words, ' + r.satirlar.length + ' lines · confidence ' + Math.round(r.guven * 100) + '% · ' +
+        r.bilgi.sureMs.toplam + ' ms · mode ' + r.bilgi.mod + ' · scale ' + r.bilgi.olcek + (r.bilgi.egim ? ' · skew ' + r.bilgi.egim + '°' : '');
+      $('metin').textContent = r.metin;
+      ctx.lineWidth = 1;
+      r.kelimeler.forEach(function (k) {
+        ctx.strokeStyle = k.guven > 0.8 ? 'rgba(0,160,80,.9)' : k.guven > 0.5 ? 'rgba(230,150,0,.9)' : 'rgba(220,40,40,.9)';
+        ctx.strokeRect(k.kutu[0] + .5, k.kutu[1] + .5, k.kutu[2], k.kutu[3]);
+      });
+      if (r.tablo) {
+        var t = document.createElement('table');
+        r.tablo.satirlar.forEach(function (s) {
+          var tr = t.insertRow();
+          s.hucreler.forEach(function (h) { tr.insertCell().textContent = h; });
+        });
+        $('tablo').appendChild(t);
+      }
+    } catch (e) {
+      $('durum').textContent = e.kod === 'IPTAL' ? 'Stopped.' : 'Error: ' + e.message;
+    }
+    $('durdur').disabled = true;
+  }
+  $('dosya').addEventListener('change', function () { if (this.files[0]) calistir(this.files[0]); });
+  $('durdur').addEventListener('click', function () { if (denetim) denetim.abort(); });
+  document.addEventListener('paste', function (ev) {
+    var it = Array.from(ev.clipboardData.items).find(function (x) { return x.type.indexOf('image/') === 0; });
+    if (it) calistir(it.getAsFile());
+  });
+
+  // --- hook for the Playwright tests (not a product API)
+  window.__ocrTest = {
+    ocr: ocr, yeniIstemci: yeniIstemci, depo: depo, workerKod: function () { return workerKod; },
+    b64Blob: function (b64, tur) { return new Blob([b64Bayt(b64)], { type: tur || 'image/png' }); }
+  };
+})();
+</script>
+</body>
+</html>

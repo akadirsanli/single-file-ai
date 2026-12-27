@@ -1,0 +1,12 @@
+{
+  "sema": {
+    "type": "object",
+    "properties": {
+      "kategori": { "type": "string", "enum": ["KIRA", "MAAS", "FATURA", "ALISVERIS", "DIGER"] },
+      "karsi_taraf": { "type": ["string", "null"], "description": "karşı taraftaki kişi ya da kurumun adı, metindeki gibi; yoksa null" },
+      "yon": { "type": "string", "enum": ["GIRIS", "CIKIS"], "description": "tutar + ise GIRIS, - ise CIKIS" }
+    },
+    "required": ["kategori", "karsi_taraf", "yon"]
+  },
+  "talimat": "İşlem açıklamasından kategori, karşı taraf ve yön çıkar. KIRA = kira; MAAS = maaş, ücret; FATURA = elektrik, su, doğalgaz, telefon, internet faturası; ALISVERIS = market, mağaza, kartla alışveriş; DIGER = diğerleri. karsi_taraf: yalnız kişinin ya da kurumun adı; ad yoksa null."
+}

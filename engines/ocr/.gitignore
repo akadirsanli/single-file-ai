@@ -1,0 +1,7 @@
+# build output and dependencies: regenerate with `npm ci && node build.mjs`
+node_modules/
+dist/
+# generated test pages, test results and measurement dumps
+test/out/
+# the page template is a source file
+!test/sayfa.html

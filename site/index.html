@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>single-file-ai: local AI in one HTML file</title>
+<meta name="description" content="An offline local-AI kernel that ships as one self-contained HTML file: a small language model, embeddings and OCR running in the page from file://, with zero network requests.">
+<style>
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --ink: #17202b; --muted: #5a6675; --line: #dfe3e8;
+    --accent: #1d4f7c; --accent-ink: #ffffff; --accent-soft: #e6eef6; --warn-bg: #fff6e0; --warn-line: #e8cf8a; --warn-ink: #5c4300;
+    --code-bg: #10161d; --code-ink: #dbe4ee; --radius: 10px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f141a; --surface: #171e26; --ink: #e7ecf2; --muted: #9aa7b6; --line: #2a343f;
+      --accent: #7fb4e3; --accent-ink: #0b1218; --accent-soft: #1c2936; --warn-bg: #2a2413; --warn-line: #5d4f1e; --warn-ink: #f0dc9c;
+      --code-bg: #0a0e13; --code-ink: #dbe4ee;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; }
+  .brand { font-weight: 700; letter-spacing: -0.01em; text-decoration: none; color: var(--ink); }
+  nav a { margin-left: 20px; text-decoration: none; color: var(--muted); font-size: 15px; }
+  nav a:hover { color: var(--ink); }
+  .hero { padding: 56px 0 40px; }
+  h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.08; letter-spacing: -0.025em; margin: 0 0 18px; }
+  .lede { font-size: clamp(18px, 2.4vw, 21px); color: var(--muted); max-width: 46em; margin: 0 0 28px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn { display: inline-block; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; border: 1px solid var(--line); color: var(--ink); background: var(--surface); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .note { font-size: 14px; color: var(--muted); margin-top: 12px; }
+  figure { margin: 36px 0 0; }
+  figure img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+  figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
+  section { padding: 44px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 28px; letter-spacing: -0.015em; margin: 0 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+  .card h3 { margin: 0 0 8px; font-size: 18px; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; }
+  .limits { background: var(--warn-bg); border: 1px solid var(--warn-line); color: var(--warn-ink); border-radius: var(--radius); padding: 20px 24px; }
+  .limits h2 { font-size: 22px; margin-bottom: 10px; }
+  .limits ul { margin: 0; padding-left: 20px; }
+  .limits li { margin: 6px 0; }
+  table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; font-size: 16px; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  .scroll { overflow-x: auto; }
+  pre { background: var(--code-bg); color: var(--code-ink); border-radius: var(--radius); padding: 18px 20px; overflow-x: auto; font: 14px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; margin: 0; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; }
+  details { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { color: var(--muted); margin: 10px 0 2px; }
+  footer { padding: 32px 0 56px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  @media (max-width: 560px) { nav a { margin-left: 12px; } .hero { padding-top: 32px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./">single-file-ai</a>
+    <nav>
+      <a href="demo.html">Demo</a>
+      <a href="https://github.com/akadirsanli/single-file-ai">GitHub</a>
+      <a href="https://github.com/akadirsanli/single-file-ai/releases">Releases</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Local AI in one HTML file.</h1>
+    <p class="lede">Double-click a file. A language model, embeddings and OCR run inside the page from <code>file://</code>, on your CPU, with zero network requests. No install, no server, no account.</p>
+    <div class="actions">
+      <a class="btn primary" href="demo.html">Open the demo</a>
+      <a class="btn" href="https://github.com/akadirsanli/single-file-ai">Source on GitHub</a>
+    </div>
+    <p class="note">The demo is the runtime-only build (about 26 MB: engines and OCR data, no models). After it loads it makes no further requests. Matching, teaching, pipelines and OCR work immediately; chat needs a language model, which you can add from the release pack or from a GGUF file on your disk.</p>
+    <figure>
+      <img src="img/pipeline.png" alt="The Pipeline tab after classifying twelve sample transaction rows locally and flagging three of them." width="1280" height="800">
+      <figcaption>The Pipeline tab: paste rows, chain classify / extract / match / rule steps, export CSV.</figcaption>
+    </figure>
+  </div>
+
+  <section>
+    <h2>What is inside</h2>
+    <div class="grid">
+      <div class="card"><h3>One file, fully offline</h3><p>Models and WebAssembly runtimes are embedded in the HTML itself. A strict Content-Security-Policy blocks every network request; the end-to-end tests count 0.</p></div>
+      <div class="card"><h3>Four engines, one kernel</h3><p>A small language model (llama.cpp WASM, GGUF), multilingual text embeddings and image embeddings (ONNX Runtime), and Tesseract OCR, each in its own worker, loaded on first use.</p></div>
+      <div class="card"><h3>Skills that do not need a big model</h3><p>Classification, few-shot teaching, name matching, routing, clustering and rule steps. A classifier taught from 12 examples per class reached 93% on synthetic data, trained in under 2 seconds.</p></div>
+      <div class="card"><h3>Structured extraction and pipelines</h3><p>Grammar-constrained output is always valid JSON. 2,000 rows through a classify-and-rule pipeline took about 19 seconds.</p></div>
+      <div class="card"><h3>Embeds into your own HTML tool</h3><p>Splice the kernel into any single-file HTML page and call one API. The embedding can be removed again byte for byte, and the kernel can save a full copy of itself.</p></div>
+      <div class="card"><h3>Bring your own model</h3><p>Add a GGUF, an ONNX folder or OCR language data from disk, or add the language model from a split pack inside the browser. A shared browser model store lets several files use one copy.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="limits">
+      <h2>Know the limits before you rely on it</h2>
+      <ul>
+        <li>Tested only in headless Chromium on a 4-core Linux VM with 16 GB RAM. Not tested on Windows, Edge, a real laptop or an 8 GB machine.</li>
+        <li>All accuracy numbers come from synthetic data.</li>
+        <li>The language model has 0.8 billion parameters. Chat is weak: it can state wrong facts (in the recorded test run it answered that a week has 4 days), get sums wrong and wander off topic. Check every number it gives you.</li>
+        <li>Slow by design: one CPU thread, about 7 to 8 tokens per second; batch extraction about 9 seconds per row.</li>
+        <li>Big files: 162 MB without a language model, about 870 MB with one, about 1 GB with the vision add-on. Expect several GB of browser memory.</li>
+        <li>Signature similarity is a ranking aid measured on synthetic signatures. It is not forgery detection.</li>
+        <li>The project was developed in Turkish: option names, result fields and error codes are Turkish; method names have English aliases and the UI is bilingual.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Measured</h2>
+    <p class="note" style="margin:0 0 14px">Headless Chromium, 4-core 2.1 GHz Linux VM, 16 GB RAM, <code>file://</code>, network blocked, synthetic data. Full tables, including failed checks, are in the repository.</p>
+    <div class="scroll">
+    <table>
+      <thead><tr><th>Capability</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Name matching (no model needed)</td><td>99.4% correct at rank 1, 168 queries × 1,600 records</td></tr>
+        <tr><td>Taught classifier</td><td>93.0% from 8 classes × 12 examples; about 70% on patterns it has never seen</td></tr>
+        <tr><td>Zero-shot classification</td><td>88.0% with label descriptions; 76.0% with bare labels</td></tr>
+        <tr><td>Routing</td><td>90.8% (8 routes, 120 requests)</td></tr>
+        <tr><td>OCR</td><td>0.6–0.8 s per screenshot; small or blurry digits can be misread</td></tr>
+        <tr><td>Schema-constrained extraction</td><td>20/20 valid JSON; all three fields right in 13/20</td></tr>
+        <tr><td>Chat (Qwen3.5-0.8B, one thread)</td><td>7–8 tokens/s; weak answer quality</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Use it from code</h2>
+<pre><code>await LocalAI.ready;
+
+// zero-shot classification (result fields keep Turkish names: etiket = label, skor = score)
+const [r] = await LocalAI.classify('rent payment for March', ['rent', 'salary', 'utilities']);
+
+// OCR an image, then chat with streaming
+const page = await LocalAI.read(imageBlob);
+await LocalAI.chat([{ rol: 'kullanici', icerik: 'Summarise: ' + page.metin }],
+                   { parca: (t) =&gt; out.append(t) });</code></pre>
+    <p class="note">Method names are English on <code>LocalAI</code> (Turkish originals on <code>YZ</code>). The full name table is in <a href="https://github.com/akadirsanli/single-file-ai/blob/main/docs/API-names.md">docs/API-names.md</a>.</p>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <details><summary>Does anything leave my computer?</summary><p>No. Once the page has loaded it makes no network requests, and its Content-Security-Policy forbids them for the page and its workers. Opened from disk, it never touches the network at all.</p></details>
+    <details><summary>What do I need to run it?</summary><p>A current Chrome or Edge and a local copy of the file. No GPU, no install. The Standard build peaked at about 4.4 GB of browser memory in our measurements, so 16 GB of RAM is comfortable; 8 GB is expected to work with a narrow margin, but that is an estimate and was not tested.</p></details>
+    <details><summary>How good is the chat?</summary><p>Modest. The model is small enough to fit in a file, and it shows: in a hand-read test only about 3 of 12 chat tasks were acceptable. It is more useful for finding a field in text you give it, or for constrained extraction with examples, than for answering knowledge questions. Classification, matching and OCR do not depend on it.</p></details>
+    <details><summary>Why is the file so large, and why is there a split pack?</summary><p>Weights are stored as base64, which adds a third to their size. The language model alone is 533 MB. Because some channels will not carry a file near 1 GB, the model can also travel as a split pack that you add inside the browser and then save as one file.</p></details>
+    <details><summary>Can I use a different model?</summary><p>Yes. Nothing in the code depends on a model name. Point the build manifest at another GGUF or ONNX model, or add one from disk in the Embed tab and save a new single file. Bigger models are slower and use more memory.</p></details>
+    <details><summary>Has this been done before?</summary><p>Partly. An earlier project, slm-in-a-box, already put a 50M-parameter chat model and its runtime into one offline HTML file of about 120 MB. What we could not find elsewhere is a single file that combines a language model, embeddings and OCR behind an embeddable API, at close to 1 GB. The design notes list what was checked and what could not be verified.</p></details>
+  </section>
+
+  <footer>
+    Apache-2.0. Bundled runtimes and models keep their own licences; see
+    <a href="https://github.com/akadirsanli/single-file-ai/blob/main/THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES</a>.
+  </footer>
+</div>
+</body>
+</html>

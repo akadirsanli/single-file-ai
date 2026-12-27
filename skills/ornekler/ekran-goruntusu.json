@@ -1,0 +1,29 @@
+{
+  "ad": "Screenshot → OCR → field extraction",
+  "aciklama": "Reads a pasted receipt / screenshot (OCR), extracts IBANs, dates and amounts by pattern, extracts the remaining fields with the language model according to the schema and runs a consistency check. Labels, rule outputs and LLM instructions are kept in Turkish because the sample data is Turkish.",
+  "girdiAlanlari": ["gorsel"],
+  "adimlar": [
+    { "tur": "oku", "ad": "OCR", "girdi": "gorsel", "cikti": "metin", "dil": "tur", "zorunlu": true },
+    { "tur": "kural", "ad": "IBANs", "girdi": "metin", "fn": "ibanlar", "cikti": "ibanlar" },
+    { "tur": "kural", "ad": "Date", "girdi": "metin", "fn": "tarih", "cikti": "tarih" },
+    { "tur": "kural", "ad": "Amount", "girdi": "metin", "fn": "tutar", "cikti": "tutar" },
+    { "tur": "cikar", "ad": "Fields", "girdi": "metin", "yay": true,
+      "talimat": "Aşağıdaki OCR metni bir banka belgesine aittir. Alanları metinde geçtiği biçimde çıkar; bulunmayan alanı boş bırak.",
+      "sema": { "type": "object",
+        "properties": {
+          "belgeTuru": { "type": "string", "enum": ["dekont", "fatura", "ekstre", "diğer"] },
+          "gonderen": { "type": "string" },
+          "alici": { "type": "string" },
+          "islemAciklamasi": { "type": "string" }
+        },
+        "required": ["belgeTuru", "gonderen", "alici", "islemAciklamasi"] } },
+    { "tur": "js", "ad": "Valid IBAN count", "ifade": "ibanlar.filter(x => ibanGecerli(x)).length", "cikti": "gecerliIbanSayisi" },
+    { "tur": "kural", "ad": "Check", "cikti": "denetim",
+      "kurallar": [
+        { "eger": { "alan": "metin", "fn": "uzunluk", "op": "kucuk", "deger": 20 }, "ise": "okunamadı" },
+        { "eger": { "hepsi": [ { "alan": "ibanlar", "op": "dolu" }, { "alan": "gecerliIbanSayisi", "op": "esit", "deger": 0 } ] }, "ise": "IBAN doğrulanamadı (OCR hatası olabilir)" },
+        { "eger": { "biri": [ { "alan": "tutar", "op": "bos" }, { "alan": "tarih", "op": "bos" } ] }, "ise": "eksik alan" }
+      ],
+      "degilse": "tamam" }
+  ]
+}

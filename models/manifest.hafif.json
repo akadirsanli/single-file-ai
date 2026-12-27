@@ -1,0 +1,54 @@
+{
+ "surum": "1.0.0",
+ "aciklama": "LIGHT edition: no language model (multilingual-e5-small q8 + dinov2-small q8 + Tesseract tur/eng). A language model can be added later through the 'add language model' flow (YZ_Model_*.yzpaket.json + parts, see embedder/README.md). Paths in 'kaynaklar' are relative to this file; real models are expected under models/real/ (node models/fetch.mjs --set=hafif). Build: node core/build/build.mjs --manifest=models/manifest.hafif.json --mod=tam --hazirla=0 --out=dist/YZ_Cekirdek_v1.0.0_Hafif.html",
+ "roller": {
+  "embed": {
+   "id": "multilingual-e5-small-q8",
+   "tur": "onnx",
+   "dosyalar": [
+    "m/e5-small/config.json",
+    "m/e5-small/tokenizer.json",
+    "m/e5-small/tokenizer_config.json",
+    "m/e5-small/onnx/model_quantized.onnx"
+   ],
+   "boyut": 384,
+   "onek": {
+    "sorgu": "query: ",
+    "belge": "passage: "
+   },
+   "havuzlama": "mean"
+  },
+  "imgEmbed": {
+   "id": "dinov2-small-q8",
+   "tur": "onnx",
+   "dosyalar": [
+    "m/dinov2-small/config.json",
+    "m/dinov2-small/preprocessor_config.json",
+    "m/dinov2-small/onnx/model_quantized.onnx"
+   ],
+   "boyut": 384,
+   "havuzlama": "cls"
+  },
+  "ocr": {
+   "diller": [
+    "tur",
+    "eng"
+   ],
+   "dosyalar": [
+    "m/tess/tur.traineddata.gz",
+    "m/tess/eng.traineddata.gz"
+   ]
+  }
+ },
+ "kaynaklar": {
+  "m/e5-small/config.json": "real/Xenova_multilingual-e5-small/config.json",
+  "m/e5-small/tokenizer.json": "real/Xenova_multilingual-e5-small/tokenizer.json",
+  "m/e5-small/tokenizer_config.json": "real/Xenova_multilingual-e5-small/tokenizer_config.json",
+  "m/e5-small/onnx/model_quantized.onnx": "real/Xenova_multilingual-e5-small/onnx/model_quantized.onnx",
+  "m/dinov2-small/config.json": "real/Xenova_dinov2-small/config.json",
+  "m/dinov2-small/preprocessor_config.json": "real/Xenova_dinov2-small/preprocessor_config.json",
+  "m/dinov2-small/onnx/model_quantized.onnx": "real/Xenova_dinov2-small/onnx/model_quantized.onnx",
+  "m/tess/tur.traineddata.gz": "../engines/ocr/dist/tur.traineddata.gz",
+  "m/tess/eng.traineddata.gz": "../engines/ocr/dist/eng.traineddata.gz"
+ }
+}

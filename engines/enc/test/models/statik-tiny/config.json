@@ -1,0 +1,9 @@
+{
+ "architectures": [
+  "StaticModel"
+ ],
+ "hidden_dim": 48,
+ "model_type": "model2vec",
+ "normalize": true,
+ "tokenizer_name": "deneme"
+}
