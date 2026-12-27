@@ -82,8 +82,11 @@ const kutuT = await s.evaluate(async () => {
 {
   let tamam = true; const ek = [];
   for (const b of kutuT.beklenen) {
-    const k = kutuT.r.kelimeler.find((x) => x.metin === b.metin);
-    if (!k) { tamam = false; ek.push(b.metin + ' not found (' + kutuT.r.metin.replace(/\n/g, ' | ') + ')'); continue; }
+    // This check is about box geometry, not reading accuracy (which depends on the fonts installed on the machine):
+    // take the recognised word whose box overlaps the drawn word, whatever text was read.
+    const kesisim = (x) => Math.max(0, Math.min(x.kutu[0] + x.kutu[2], b.kutu[0] + b.kutu[2]) - Math.max(x.kutu[0], b.kutu[0])) * Math.max(0, Math.min(x.kutu[1] + x.kutu[3], b.kutu[1] + b.kutu[3]) - Math.max(x.kutu[1], b.kutu[1]));
+    const k = kutuT.r.kelimeler.slice().sort((x, y) => kesisim(y) - kesisim(x)).find((x) => kesisim(x) > 0);
+    if (!k) { tamam = false; ek.push('no word box at the position of ' + b.metin + ' (' + kutuT.r.metin.replace(/\n/g, ' | ') + ')'); continue; }
     const fark = Math.max(Math.abs(k.kutu[0] - b.kutu[0]), Math.abs(k.kutu[1] - b.kutu[1]), Math.abs(k.kutu[0] + k.kutu[2] - b.kutu[0] - b.kutu[2]), Math.abs(k.kutu[1] + k.kutu[3] - b.kutu[1] - b.kutu[3]));
     ek.push(b.metin + ' largest edge difference ' + fark.toFixed(1) + ' px');
     if (fark > 3) tamam = false;
