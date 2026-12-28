@@ -122,7 +122,7 @@ async function bolum(ad, fn) {
     await page.locator('.yazma .kucuk-resim .dugme').first().click();
     await page.locator('.yazma .kucuk-resim .dugme').first().click();
     kontrol('a thumbnail can be removed', (await page.locator('.yazma .kucuk-resim img').count()) === 2);
-    const boyut = await page.locator('.yazma .kucuk-resim img').first().evaluate((i) => i.naturalWidth + 'x' + i.naturalHeight);
+    const boyut = await page.locator('.yazma .kucuk-resim img').first().evaluate(async (i) => { if (!i.complete || !i.naturalWidth) await new Promise((r) => { i.addEventListener('load', r, { once: true }); i.addEventListener('error', r, { once: true }); setTimeout(r, 10000); }); return i.naturalWidth + 'x' + i.naturalHeight; });   // wait for the decode: slow machines reach this line before the image has loaded
     kontrol('the thumbnail really decoded (blob: img, CSP img-src blob:)', boyut === '640x420', boyut);
     await cek(page, '03-sohbet-gorsel-ekli');
 
